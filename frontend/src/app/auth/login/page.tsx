@@ -298,7 +298,9 @@ function LoginContent() {
     <div className="min-h-screen flex items-center justify-center bg-background px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-6">
-          <img src="/logo.svg" alt="Flo" width={96} height={96} className="mx-auto mb-3" />
+          <img src="/cs-fire.svg" alt="" width={96} height={96} className="mx-auto mb-3" />
+          <div className="text-3xl font-bold tracking-tight">CS Master Food</div>
+          <div className="text-sm text-muted-foreground">Gestão inteligente. Operação completa.</div>
           <p className="text-muted-foreground mt-2">{t('signInTitle')}</p>
         </div>
         {dbError && (

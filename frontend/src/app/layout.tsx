@@ -28,16 +28,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Flo',
-  description: 'Smart Point of Sale for restaurants',
+  title: 'CS Master Food',
+  description: 'Gestão inteligente. Operação completa.',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'Flo',
+    title: 'CS Master Food',
   },
   icons: {
     icon: [
+      { url: '/cs-fire.svg', type: 'image/svg+xml' },
       { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
       { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
     ],
@@ -46,7 +47,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#3248FF',
+  themeColor: '#D71920',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 1,
@@ -59,7 +60,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="pt-BR" suppressHydrationWarning>
       <head>
         {/* gh-513 FOUC guard: apply the last-resolved palette before first
             paint. Priority: ?theme= URL param (standalone windows opened by

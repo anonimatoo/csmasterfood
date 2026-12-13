@@ -1,11 +1,11 @@
 {
-  "name": "Flo",
-  "short_name": "Flo",
-  "description": "Smart Point of Sale for restaurants, salons, and retail",
+  "name": "CS Master Food",
+  "short_name": "CS Master Food",
+  "description": "Gestão inteligente. Operação completa.",
   "start_url": "/dashboard",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#3248FF",
+  "theme_color": "#D71920",
   "orientation": "any",
   "icons": [
     {
