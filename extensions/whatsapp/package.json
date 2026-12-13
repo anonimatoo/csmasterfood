@@ -1,0 +1,1 @@
+{"name":"cs-master-food-whatsapp","private":true,"type":"module","scripts":{"start":"node index.mjs","test":"node --test"},"dependencies":{"@builderbot/bot":"1.6.0","@builderbot/provider-meta":"1.6.0"},"overrides":{"sharp":"0.35.6","file-type":"22.3.0"}}
