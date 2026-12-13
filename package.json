@@ -1,7 +1,7 @@
 {
-  "name": "flo-desktop",
+  "name": "cs-master-food",
   "version": "3.17.5",
-  "description": "Free, open-source, offline-first restaurant POS with KDS, SQLite, and thermal printer support.",
+  "description": "CS Master Food — Gestão inteligente. Operação completa.",
   "engines": {
     "node": ">=22.12.0"
   },
@@ -434,16 +434,15 @@
     "test:feature-tips": "tsx --tsconfig tests/tsconfig.json -r ./tests/register-tsx.cjs tests/feature-tips.test.ts"
   },
   "author": {
-    "name": "Flo",
-    "email": "support@flo.local"
+    "name": "CS Soluções Digitais"
   },
-  "homepage": "https://flopos.com",
+  "homepage": "https://github.com/anonimatoo/csmasterfood",
   "repository": {
     "type": "git",
-    "url": "https://github.com/FreeOpenSourcePOS/FloCafe.git"
+    "url": "https://github.com/anonimatoo/csmasterfood.git"
   },
   "bugs": {
-    "url": "https://github.com/FreeOpenSourcePOS/FloCafe/issues"
+    "url": "https://github.com/anonimatoo/csmasterfood/issues"
   },
   "license": "MIT",
   "overrides": {
@@ -510,8 +509,8 @@
     "ws": "^8.23.1"
   },
   "build": {
-    "appId": "com.flo.desktop",
-    "productName": "Flo Cafe",
+    "appId": "br.com.cssolucoesdigitais.csmasterfood",
+    "productName": "CS Master Food",
     "icon": "assets/icon-512.png",
     "afterPack": "scripts/afterPack.js",
     "asar": true,
@@ -523,12 +522,14 @@
       "dist/**/*",
       "node_modules/**/*",
       "!**/*.{js,cjs,mjs,d.ts,d.cts,d.mts}.map",
-      "!**/better-sqlite3/build/Release/test_extension.node"
+      "!**/better-sqlite3/build/Release/test_extension.node",
+      "LICENSE",
+      "THIRD-PARTY-NOTICES.md"
     ],
     "publish": {
       "provider": "github",
-      "owner": "FreeOpenSourcePOS",
-      "repo": "FloCafe",
+      "owner": "anonimatoo",
+      "repo": "csmasterfood",
       "releaseType": "release",
       "channel": "latest"
     },
@@ -551,28 +552,10 @@
           "arch": [
             "x64"
           ]
-        },
-        {
-          "target": "appx",
-          "arch": [
-            "x64",
-            "arm64"
-          ]
         }
       ],
-      "icon": "assets/icon.ico",
-      "artifactName": "flocafe-${version}-win-${arch}.${ext}"
-    },
-    "appx": {
-      "applicationId": "FloCafe",
-      "backgroundColor": "#1e1e2e",
-      "publisherDisplayName": "Codify Apps Private Limited",
-      "identityName": "CodifyAppsPrivateLimited.FloCafe",
-      "publisher": "CN=34AFD24D-EC88-44B8-B309-08BB8A6BB5F7",
-      "displayName": "Flo Cafe",
-      "languages": [
-        "en-US"
-      ]
+      "icon": "assets/cs-fire.ico",
+      "artifactName": "CS-Master-Food-Setup.${ext}"
     },
     "mac": {
       "target": [
@@ -643,7 +626,7 @@
     },
     "linux": {
       "synopsis": "Self-hosted Point of Sale for cafes and restaurants",
-      "description": "Flo is a free, open-source point-of-sale system for cafes, restaurants, and small kitchens. Local-first, offline-capable, no cloud lock-in, no per-seat fees.",
+      "description": "CS Master Food — Gestão inteligente. Operação completa.",
       "target": [
         {
           "target": "AppImage",
@@ -674,32 +657,22 @@
           ]
         }
       ],
-      "icon": "assets",
+      "icon": "assets/cs-fire.png",
       "category": "Office",
-      "executableName": "flocafe",
-      "artifactName": "flocafe-${version}-linux.${ext}",
-      "extraFiles": [
-        {
-          "from": "assets/com.flo.desktop.metainfo.xml",
-          "to": "usr/share/metainfo/com.flo.desktop.metainfo.xml"
-        },
-        {
-          "from": "assets/icons",
-          "to": "usr/share/icons"
-        }
-      ],
+      "executableName": "cs-master-food",
+      "artifactName": "cs-master-food-${version}-${arch}.${ext}",
       "desktop": {
         "entry": {
-          "Name": "Flo Cafe",
-          "Comment": "Free, open-source POS for cafes and restaurants",
+          "Name": "CS Master Food",
+          "Comment": "CS Master Food — Gestão inteligente. Operação completa.",
           "GenericName": "Point of Sale",
           "Keywords": "pos;point of sale;restaurant;cafe;billing;invoice;",
-          "StartupWMClass": "flo-desktop"
+          "StartupWMClass": "cs-master-food"
         }
       }
     },
     "appImage": {
-      "artifactName": "flocafe-${version}-linux.appimage"
+      "artifactName": "cs-master-food-${version}-${arch}.AppImage"
     },
     "snapcraft": {
       "base": "core24",
