@@ -47,7 +47,7 @@ function useAccent() {
 
 export function AccentTheme() {
   const { color } = useAccent();
-  const tokens = accentTokens(color);
+  const tokens = accentTokens(color ?? accents[0].color);
   if (!tokens) return null;
   const declarations = Object.entries(tokens)
     .map(([key, value]) => `${key}:${value}`)
