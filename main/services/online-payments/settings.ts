@@ -18,7 +18,7 @@ import { simulatorAllowed } from './providers';
 const developer = () =>
   !app.isPackaged || process.env.FLO_SHOW_UNVERIFIED_PAYMENT_PROVIDERS === '1';
 
-function activeCredentialsFor(providerId: string | null) {
+export function activeCredentialsFor(providerId: string | null) {
   if (!providerId) return null;
   const activeProvider = getSettingValue('online_payment_provider') || null;
   if (activeProvider !== providerId) return null;
@@ -96,7 +96,10 @@ export function onlinePaymentProviders() {
           },
         ]
       : []),
-    ...visiblePaymentProviders({ developer: developer() }),
+    ...visiblePaymentProviders({ developer: developer() }).filter(p => p.id !== 'mercado-pago'),
+    ...PAYMENT_PROVIDERS.filter(p => p.id === 'mercado-pago').map(p => ({
+      ...p, name: 'Mercado Pago · Checkout Pro (teste)', sandbox: true,
+    })),
   ];
 }
 
@@ -109,10 +112,11 @@ export function updateOnlinePaymentSettings(input: Record<string, unknown>) {
     providerId === 'simulator' && simulatorAllowed()
       ? { id: 'simulator', status: 'verified' as const }
       : PAYMENT_PROVIDERS.find((entry) => entry.id === providerId);
-  if (!provider || (!developer() && provider.status !== 'verified'))
+  const sandbox = providerId === 'mercado-pago';
+  if (!provider || (!sandbox && !developer() && provider.status !== 'verified'))
     throw Object.assign(new Error('Provider is not available'), { statusCode: 400 });
   const enabled = input.allowPayNow === true;
-  if (enabled && provider.status !== 'verified')
+  if (enabled && !sandbox && provider.status !== 'verified')
     throw Object.assign(new Error('An unverified provider cannot be enabled'), { statusCode: 409 });
   const expiry = Number(input.expiryMinutes ?? 30);
   if (!Number.isInteger(expiry) || expiry < 5 || expiry > 120)
@@ -130,6 +134,17 @@ export function updateOnlinePaymentSettings(input: Record<string, unknown>) {
     (!secretKey || !webhookSecret)
   )
     throw Object.assign(new Error('Both secrets are required'), { statusCode: 400 });
+  if (sandbox && (enabled || input.secretKey || input.webhookSecret)) {
+    if (!secretKey?.startsWith('TEST-') || !webhookSecret?.trim())
+      throw Object.assign(new Error('Use credenciais de teste e o segredo do webhook.'), { statusCode: 400 });
+    if (enabled && process.env.CS_MP_SANDBOX !== '1')
+      throw Object.assign(new Error('Ative CS_MP_SANDBOX somente em uma loja de teste.'), { statusCode: 409 });
+    if (enabled && !/^\d+$/.test(process.env.MERCADO_PAGO_COLLECTOR_ID ?? ''))
+      throw Object.assign(new Error('Configure o ID do recebedor de teste no servidor.'), { statusCode: 409 });
+    const gateway = readGatewaySettings();
+    if (enabled && (!gateway.domain || !gateway.storeId))
+      throw Object.assign(new Error('Vincule o gateway da loja antes de ativar.'), { statusCode: 409 });
+  }
   const previousCredentials = readPaymentCredentials();
   let credentialId = '';
   let wroteCredentials = false;

@@ -295,6 +295,11 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
   const base = cfg.baseUrl ?? 'https://api.mercadopago.com';
   const headers = jsonHeaders(`Bearer ${cfg.secretKey}`);
   const clock = () => (cfg.now ?? Date.now)();
+  const sandbox = Boolean(cfg.merchantAccount);
+  const validateAccount = (payment: Record<string, unknown>) => {
+    if (sandbox && (payment.live_mode !== false || String(payment.collector_id) !== cfg.merchantAccount ||
+      payment.currency_id !== 'BRL' || !payment.id)) throw new Error('payment_account_mismatch');
+  };
   const approvedOrLatest = async (reference: string) => {
     const found = await callJson(
       cfg,
@@ -305,15 +310,19 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
     const matches = results.filter(
       (entry) => 'external_reference' in entry && entry.external_reference === reference,
     );
+    for (const payment of matches) validateAccount(payment);
+    if (matches.filter(p => p.status === 'approved').length > 1) throw new Error('duplicate_payment');
     return matches.find((entry) => entry.status === 'approved') ?? matches[0] ?? null;
   };
   return {
     id: 'mercado-pago',
     capabilities: capabilitiesFor('mercado-pago'),
     async createCheckout(input) {
+      if (sandbox && (input.currency !== 'BRL' || !/^[1-9]\d*$/.test(input.amountMinor)))
+        throw new Error('invalid_checkout_amount');
       const created = await callJson(cfg, `${base}/checkout/preferences`, {
         method: 'POST',
-        headers,
+        headers: { ...headers, 'X-Idempotency-Key': input.reference },
         body: JSON.stringify({
           items: [
             {
@@ -334,7 +343,10 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
           expiration_date_to: input.expiresAt,
         }),
       });
-      return { url: created.init_point as string, providerReference: input.reference };
+      const url = String(sandbox ? created.sandbox_init_point : created.init_point);
+      if (sandbox && new URL(url).origin !== 'https://sandbox.mercadopago.com.br')
+        throw new Error('invalid_sandbox_url');
+      return { url, providerReference: input.reference };
     },
     async verifyWebhook(rawBody, incoming) {
       const parts = Object.fromEntries(
@@ -344,6 +356,7 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
       );
       const event = JSON.parse(rawBody.toString('utf8'));
       const id = String(event.data?.id ?? '');
+      requireSignature(/^\d+$/.test(id) && !!header(incoming, 'x-request-id') && event.type === 'payment');
       const manifest = `id:${id};request-id:${header(incoming, 'x-request-id')};ts:${parts.ts};`;
       requireSignature(safeEqual(parts.v1 ?? '', hmac('sha256', cfg.webhookSecret, manifest)));
       requireSignature(/^\d{10}(?:\d{3})?$/.test(parts.ts));
@@ -351,6 +364,8 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
       const payment = await callJson(cfg, `${base}/v1/payments/${encodeURIComponent(id)}`, {
         headers,
       });
+      validateAccount(payment);
+      if (String(payment.id) !== id || !payment.external_reference) throw new Error('payment_reference_mismatch');
       return {
         eventId: `${id}:${payment.status}`,
         reference: payment.external_reference as string,
@@ -362,6 +377,8 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
       const state =
         current.status === 'approved'
           ? 'succeeded'
+          : current.status === 'refunded' ? 'refunded'
+          : current.status === 'expired' ? 'expired'
           : ['rejected', 'cancelled'].includes(current.status)
             ? 'failed'
             : 'pending';

@@ -1,3 +1,4 @@
+import { getDatabase } from '../db';
 import { Router } from 'express';
 import expressRateLimit from 'express-rate-limit';
 import { requirePermission } from '../services/authorization';
@@ -21,6 +22,13 @@ router.use(
 router.get('/', (_req, res) =>
   res.json({ settings: readOnlinePaymentSettings(), providers: onlinePaymentProviders() }),
 );
+router.get('/mercado-pago/recent', (_req, res) => {
+  const attempts = getDatabase().prepare(
+    `SELECT id, amount_minor, currency, status, updated_at FROM online_payment_attempts
+     WHERE provider_id = 'mercado-pago' ORDER BY updated_at DESC, rowid DESC LIMIT 10`,
+  ).all();
+  res.set('Cache-Control', 'no-store').json({ attempts });
+});
 router.put('/', (req, res) => {
   try {
     res.json({ settings: updateOnlinePaymentSettings(req.body ?? {}) });

@@ -18,6 +18,7 @@ type Settings = {
   allowPayNow: boolean;
   autoAcceptPaid: boolean;
   expiryMinutes: number;
+  webhookUrl?: string | null;
   keyLastFour: string | null;
   webhookLastFour: string | null;
 };
@@ -29,6 +30,15 @@ export function OnlinePaymentsCard({ isActive }: { isActive: boolean }) {
   const [providers, setProviders] = useState<Provider[]>([]);
   const [secretKey, setSecretKey] = useState('');
   const [webhookSecret, setWebhookSecret] = useState('');
+  const [attempts, setAttempts] = useState<Array<{ id: string; amount_minor: string; currency: string; status: string; updated_at: string }> | null>(null);
+  const refresh = async () => {
+    try {
+      const { data } = await api.get('/online-payments/mercado-pago/recent');
+      setAttempts(data.attempts);
+    } catch {
+      toast.error('Falha ao consultar as tentativas de pagamento.');
+    }
+  };
   const load = useCallback(
     () =>
       api
@@ -67,12 +77,34 @@ export function OnlinePaymentsCard({ isActive }: { isActive: boolean }) {
       className="space-y-4 text-sm"
     >
       <SettingsSectionHeader title={t('title')} description={t('hint')} />
+      {chosen?.id === 'mercado-pago' && (
+        <aside className="rounded-xl border bg-muted p-4 space-y-2">
+          <strong>Checkout Pro · Apenas testes</strong>
+          <p>Use o Access Token TEST- da conta de teste desta loja. O servidor confere o recebedor e o valor em reais. Não use para vendas reais.</p>
+          <p>O checkout hospedado apresenta os meios disponíveis na conta. A confirmação depende da consulta ao Mercado Pago.</p>
+          {settings.webhookUrl && <p className="break-all">Webhook de pagamentos · {settings.webhookUrl}</p>}
+          <Button type="button" variant="outline" onClick={() => void refresh()}>Consultar últimas tentativas</Button>
+          {attempts?.length === 0 && <p>Nenhuma tentativa registrada.</p>}
+          {attempts?.map(row => (
+            <div key={row.id} className="border-t pt-2">
+              <span className="font-medium">{new Intl.NumberFormat('pt-BR', {style:'currency',currency:row.currency}).format(Number(row.amount_minor)/100)}</span>
+              {' · '}{new Map(Object.entries({pending:'Pendente', succeeded:'Aprovado', failed:'Recusado', expired:'Expirado', refunded:'Estornado', needs_attention:'Revisar'})).get(row.status) ?? row.status}
+              <div className="text-xs break-all">{row.id} · {row.updated_at} UTC</div>
+            </div>
+          ))}
+        </aside>
+      )}
       <label className="block space-y-1">
         <span className="font-medium">{t('provider')}</span>
         <select
           className={INPUT_CLASS}
           value={settings.providerId ?? ''}
-          onChange={(event) => setSettings({ ...settings, providerId: event.target.value })}
+          onChange={(event) => {
+            setSecretKey('');
+            setWebhookSecret('');
+            setSettings({ ...settings, providerId: event.target.value, allowPayNow: false,
+              keyLastFour: null, webhookLastFour: null, webhookUrl: null });
+          }}
         >
           <option value="" />
           {providers.map((provider) => (
@@ -113,7 +145,7 @@ export function OnlinePaymentsCard({ isActive }: { isActive: boolean }) {
         <span>{t('allowPayNow')}</span>
         <Toggle
           value={settings.allowPayNow}
-          disabled={chosen?.status !== 'verified'}
+          disabled={chosen?.status !== 'verified' && chosen?.id !== 'mercado-pago'}
           label={t('allowPayNow')}
           onChange={(allowPayNow) => setSettings({ ...settings, allowPayNow })}
         />
