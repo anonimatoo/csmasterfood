@@ -1,0 +1,1201 @@
+Projeto	Pacote	Versão	Licença declarada	Grupo
+.	@borewit/text-codec	0.2.2	MIT	execução ou opcional
+.	@cacheable/memory	2.2.0	MIT	execução ou opcional
+.	@cacheable/node-cache	1.7.6	MIT	execução ou opcional
+.	@cacheable/utils	2.5.0	MIT	execução ou opcional
+.	@electron-internal/extract-zip	1.0.4	BSD-2-Clause	desenvolvimento
+.	@electron/asar	4.3.1	MIT	desenvolvimento
+.	@electron/fuses	1.8.0	MIT	desenvolvimento
+.	@electron/get	5.0.0	MIT	desenvolvimento
+.	@electron/get	5.1.0	MIT	desenvolvimento
+.	@electron/notarize	2.5.0	MIT	desenvolvimento
+.	@electron/osx-sign	1.3.3	BSD-2-Clause	desenvolvimento
+.	@electron/rebuild	4.2.1	MIT	desenvolvimento
+.	@electron/universal	3.0.6	MIT	desenvolvimento
+.	@electron/windows-sign	1.2.2	BSD-2-Clause	desenvolvimento
+.	@emnapi/runtime	1.11.3	MIT	execução ou opcional
+.	@epic-web/invariant	1.0.0	MIT	desenvolvimento
+.	@esbuild/aix-ppc64	0.28.2	MIT	desenvolvimento
+.	@esbuild/android-arm	0.28.2	MIT	desenvolvimento
+.	@esbuild/android-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/android-x64	0.28.2	MIT	desenvolvimento
+.	@esbuild/darwin-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/darwin-x64	0.28.2	MIT	desenvolvimento
+.	@esbuild/freebsd-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/freebsd-x64	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-arm	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-ia32	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-loong64	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-mips64el	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-ppc64	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-riscv64	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-s390x	0.28.2	MIT	desenvolvimento
+.	@esbuild/linux-x64	0.28.2	MIT	desenvolvimento
+.	@esbuild/netbsd-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/netbsd-x64	0.28.2	MIT	desenvolvimento
+.	@esbuild/openbsd-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/openbsd-x64	0.28.2	MIT	desenvolvimento
+.	@esbuild/openharmony-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/sunos-x64	0.28.2	MIT	desenvolvimento
+.	@esbuild/win32-arm64	0.28.2	MIT	desenvolvimento
+.	@esbuild/win32-ia32	0.28.2	MIT	desenvolvimento
+.	@esbuild/win32-x64	0.28.2	MIT	desenvolvimento
+.	@fast-csv/format	4.3.5	MIT	execução ou opcional
+.	@fast-csv/parse	4.3.6	MIT	execução ou opcional
+.	@formatjs/icu-messageformat-parser	3.5.23	MIT	desenvolvimento
+.	@formatjs/icu-skeleton-parser	2.1.13	MIT	desenvolvimento
+.	@googleapis/drive	27.1.0	Apache-2.0	execução ou opcional
+.	@hapi/boom	9.1.4	BSD-3-Clause	execução ou opcional
+.	@hapi/hoek	9.3.0	BSD-3-Clause	execução ou opcional
+.	@img/colour	1.1.0	MIT	execução ou opcional
+.	@img/sharp-darwin-arm64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-darwin-x64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-freebsd-wasm32	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-libvips-darwin-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-darwin-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linux-arm	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linux-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linux-ppc64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linux-riscv64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linux-s390x	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linux-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linuxmusl-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-libvips-linuxmusl-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-linux-arm	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-linux-arm64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-linux-ppc64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-linux-riscv64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-linux-s390x	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-linux-x64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-linuxmusl-arm64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-linuxmusl-x64	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-wasm32	0.35.6	Apache-2.0 AND LGPL-3.0-or-later AND MIT	execução ou opcional
+.	@img/sharp-webcontainers-wasm32	0.35.6	Apache-2.0	execução ou opcional
+.	@img/sharp-win32-arm64	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-win32-ia32	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+.	@img/sharp-win32-x64	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+.	@isaacs/nonrecursive-glob-match	1.1.0	BlueOak-1.0.0	execução ou opcional
+.	@keyv/bigmap	1.3.1	MIT	execução ou opcional
+.	@keyv/serialize	1.1.1	MIT	execução ou opcional
+.	@leichtgewicht/ip-codec	2.0.5	MIT	execução ou opcional
+.	@malept/cross-spawn-promise	2.0.0	Apache-2.0	desenvolvimento
+.	@malept/flatpak-bundler	0.4.0	MIT	desenvolvimento
+.	@noble/hashes	1.8.0	MIT	desenvolvimento
+.	@nodelib/fs.scandir	2.1.5	MIT	desenvolvimento
+.	@nodelib/fs.stat	2.0.5	MIT	desenvolvimento
+.	@nodelib/fs.walk	1.2.8	MIT	desenvolvimento
+.	@oxfmt/binding-android-arm-eabi	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-android-arm64	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-darwin-arm64	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-darwin-x64	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-freebsd-x64	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-arm-gnueabihf	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-arm-musleabihf	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-arm64-gnu	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-arm64-musl	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-ppc64-gnu	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-riscv64-gnu	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-riscv64-musl	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-s390x-gnu	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-x64-gnu	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-linux-x64-musl	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-openharmony-arm64	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-win32-arm64-msvc	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-win32-ia32-msvc	0.81.0	MIT	desenvolvimento
+.	@oxfmt/binding-win32-x64-msvc	0.81.0	MIT	desenvolvimento
+.	@oxlint/binding-android-arm-eabi	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-android-arm64	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-darwin-arm64	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-darwin-x64	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-freebsd-x64	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-arm-gnueabihf	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-arm-musleabihf	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-arm64-gnu	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-arm64-musl	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-ppc64-gnu	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-riscv64-gnu	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-riscv64-musl	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-s390x-gnu	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-x64-gnu	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-linux-x64-musl	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-openharmony-arm64	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-win32-arm64-msvc	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-win32-ia32-msvc	1.96.0	MIT	desenvolvimento
+.	@oxlint/binding-win32-x64-msvc	1.96.0	MIT	desenvolvimento
+.	@paralleldrive/cuid2	2.3.1	MIT	desenvolvimento
+.	@peculiar/asn1-schema	2.11.0	MIT	desenvolvimento
+.	@peculiar/json-schema	1.1.12	MIT	desenvolvimento
+.	@peculiar/utils	2.0.3	MIT	desenvolvimento
+.	@peculiar/webcrypto	1.7.1	MIT	desenvolvimento
+.	@pinojs/redact	0.4.0	MIT	execução ou opcional
+.	@point-of-sale/codepage-encoder	3.0.2	MIT	execução ou opcional
+.	@posthog/core	1.71.1	MIT	execução ou opcional
+.	@posthog/types	1.428.1	MIT	execução ou opcional
+.	@protobufjs/aspromise	1.1.2	BSD-3-Clause	execução ou opcional
+.	@protobufjs/base64	1.1.2	BSD-3-Clause	execução ou opcional
+.	@protobufjs/codegen	2.0.5	BSD-3-Clause	execução ou opcional
+.	@protobufjs/eventemitter	1.1.1	BSD-3-Clause	execução ou opcional
+.	@protobufjs/fetch	1.1.1	BSD-3-Clause	execução ou opcional
+.	@protobufjs/float	1.0.2	BSD-3-Clause	execução ou opcional
+.	@protobufjs/path	1.1.2	BSD-3-Clause	execução ou opcional
+.	@protobufjs/pool	1.1.0	BSD-3-Clause	execução ou opcional
+.	@protobufjs/utf8	1.1.2	BSD-3-Clause	execução ou opcional
+.	@sindresorhus/merge-streams	4.0.0	MIT	desenvolvimento
+.	@tokenizer/inflate	0.4.1	MIT	execução ou opcional
+.	@tokenizer/token	0.3.0	MIT	execução ou opcional
+.	@types/better-sqlite3	9.6.0	MIT	desenvolvimento
+.	@types/body-parser	1.19.6	MIT	desenvolvimento
+.	@types/connect	3.4.38	MIT	desenvolvimento
+.	@types/cookiejar	2.1.5	MIT	desenvolvimento
+.	@types/cors	2.8.19	MIT	desenvolvimento
+.	@types/debug	4.1.13	MIT	desenvolvimento
+.	@types/express	5.0.6	MIT	desenvolvimento
+.	@types/express-serve-static-core	5.1.2	MIT	desenvolvimento
+.	@types/fs-extra	9.0.13	MIT	desenvolvimento
+.	@types/http-errors	2.0.5	MIT	desenvolvimento
+.	@types/jsonwebtoken	9.0.10	MIT	desenvolvimento
+.	@types/katex	0.16.8	MIT	desenvolvimento
+.	@types/methods	1.1.4	MIT	desenvolvimento
+.	@types/ms	2.1.0	MIT	desenvolvimento
+.	@types/node	14.18.63	MIT	execução ou opcional
+.	@types/node	24.13.3	MIT	desenvolvimento
+.	@types/node	26.6.11	MIT	execução ou opcional
+.	@types/qrcode	1.5.6	MIT	desenvolvimento
+.	@types/qs	6.15.1	MIT	desenvolvimento
+.	@types/range-parser	1.2.7	MIT	desenvolvimento
+.	@types/send	1.2.1	MIT	desenvolvimento
+.	@types/serve-static	2.2.0	MIT	desenvolvimento
+.	@types/superagent	8.1.10	MIT	desenvolvimento
+.	@types/supertest	7.2.1	MIT	desenvolvimento
+.	@types/unist	2.0.11	MIT	desenvolvimento
+.	@types/ws	8.18.2	MIT	desenvolvimento
+.	@typescript/typescript-aix-ppc64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-darwin-arm64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-darwin-x64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-freebsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-freebsd-x64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-arm	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-arm64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-loong64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-mips64el	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-ppc64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-riscv64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-s390x	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-linux-x64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-netbsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-netbsd-x64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-openbsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-openbsd-x64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-sunos-x64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-win32-arm64	7.0.2	Apache-2.0	desenvolvimento
+.	@typescript/typescript-win32-x64	7.0.2	Apache-2.0	desenvolvimento
+.	@whiskeysockets/baileys	7.0.1	MIT	execução ou opcional
+.	@xmldom/xmldom	0.8.15	MIT	desenvolvimento
+.	abbrev	4.0.0	ISC	desenvolvimento
+.	accepts	2.0.0	MIT	execução ou opcional
+.	agent-base	7.1.4	MIT	execução ou opcional
+.	ajv	8.20.0	MIT	desenvolvimento
+.	ansi-regex	5.0.1	MIT	execução ou opcional
+.	ansi-regex	6.6.0	MIT	desenvolvimento
+.	ansi-styles	4.3.0	MIT	execução ou opcional
+.	app-builder-lib	26.18.0	MIT	desenvolvimento
+.	archiver	5.3.2	MIT	execução ou opcional
+.	archiver-utils	2.1.0	MIT	execução ou opcional
+.	archiver-utils	3.0.4	MIT	execução ou opcional
+.	argparse	2.0.1	Python-2.0	execução ou opcional
+.	argparse	3.0.3	PSF-2.0	desenvolvimento
+.	asap	2.0.6	MIT	desenvolvimento
+.	asn1js	3.1.0	BSD-3-Clause	desenvolvimento
+.	async	3.2.6	MIT	execução ou opcional
+.	async-exit-hook	2.0.1	MIT	desenvolvimento
+.	async-mutex	0.5.0	MIT	execução ou opcional
+.	asynckit	0.4.0	MIT	desenvolvimento
+.	at-least-node	1.0.0	ISC	desenvolvimento
+.	atomic-sleep	1.0.0	MIT	execução ou opcional
+.	aws4	1.13.2	MIT	desenvolvimento
+.	balanced-match	4.0.4	MIT	execução ou opcional
+.	base64-js	1.5.1	MIT	execução ou opcional
+.	bcryptjs	3.0.3	BSD-3-Clause	execução ou opcional
+.	better-sqlite3	13.2.0	MIT	execução ou opcional
+.	bignumber.js	9.3.1	MIT	execução ou opcional
+.	bl	4.1.0	MIT	execução ou opcional
+.	bluebird	3.7.2	MIT	execução ou opcional
+.	body-parser	2.4.0	MIT	execução ou opcional
+.	bonjour-service	1.4.4	MIT	execução ou opcional
+.	brace-expansion	5.0.12	MIT	execução ou opcional
+.	braces	3.0.3	MIT	desenvolvimento
+.	buffer	5.7.1	MIT	execução ou opcional
+.	buffer-crc32	0.2.13	MIT	execução ou opcional
+.	buffer-equal-constant-time	1.0.1	BSD-3-Clause	execução ou opcional
+.	buffer-from	1.1.2	MIT	desenvolvimento
+.	builder-util	26.16.0	MIT	desenvolvimento
+.	builder-util-runtime	9.7.0	MIT	execução ou opcional
+.	bytes	3.1.2	MIT	execução ou opcional
+.	bytestreamjs	2.0.1	BSD-3-Clause	desenvolvimento
+.	cacheable	2.5.0	MIT	execução ou opcional
+.	call-bind-apply-helpers	1.0.2	MIT	execução ou opcional
+.	call-bound	1.0.4	MIT	execução ou opcional
+.	camelcase	5.3.1	MIT	execução ou opcional
+.	chalk	4.1.2	MIT	desenvolvimento
+.	character-entities	2.0.2	MIT	desenvolvimento
+.	character-entities-legacy	3.0.0	MIT	desenvolvimento
+.	character-reference-invalid	2.0.1	MIT	desenvolvimento
+.	chromium-pickle-js	0.2.0	MIT	desenvolvimento
+.	ci-info	4.3.1	MIT	desenvolvimento
+.	ci-info	4.4.0	MIT	desenvolvimento
+.	cliui	6.0.0	ISC	execução ou opcional
+.	cliui	8.0.1	ISC	desenvolvimento
+.	color-convert	2.0.1	MIT	execução ou opcional
+.	color-name	1.1.4	MIT	execução ou opcional
+.	combined-stream	1.0.8	MIT	desenvolvimento
+.	commander	15.1.0	MIT	desenvolvimento
+.	commander	9.5.0	MIT	desenvolvimento
+.	compare-version	0.1.2	MIT	desenvolvimento
+.	component-emitter	1.3.1	MIT	desenvolvimento
+.	compress-commons	4.1.2	MIT	execução ou opcional
+.	content-disposition	2.0.1	MIT	execução ou opcional
+.	content-type	2.1.0	MIT	execução ou opcional
+.	cookie	0.7.2	MIT	execução ou opcional
+.	cookie-signature	1.2.2	MIT	execução ou opcional
+.	cookiejar	2.1.4	MIT	desenvolvimento
+.	core-util-is	1.0.3	MIT	execução ou opcional
+.	cors	2.8.6	MIT	execução ou opcional
+.	crc-32	1.2.2	Apache-2.0	execução ou opcional
+.	crc32-stream	4.0.3	MIT	execução ou opcional
+.	cross-dirname	0.1.0	MIT	desenvolvimento
+.	cross-env	10.1.0	MIT	desenvolvimento
+.	cross-spawn	7.1.2	MIT	desenvolvimento
+.	curve25519-js	0.0.4	MIT	execução ou opcional
+.	data-uri-to-buffer	4.0.1	MIT	execução ou opcional
+.	dayjs	1.11.23	MIT	execução ou opcional
+.	debug	4.4.3	MIT	execução ou opcional
+.	decamelize	1.2.0	MIT	execução ou opcional
+.	decimal.js	10.6.0	MIT	execução ou opcional
+.	decode-named-character-reference	1.3.0	MIT	desenvolvimento
+.	delayed-stream	1.0.0	MIT	desenvolvimento
+.	depd	2.0.0	MIT	execução ou opcional
+.	dequal	2.0.3	MIT	desenvolvimento
+.	detect-libc	2.1.2	Apache-2.0	execução ou opcional
+.	devlop	1.1.0	MIT	desenvolvimento
+.	dezalgo	1.0.4	ISC	desenvolvimento
+.	dijkstrajs	1.0.3	MIT	execução ou opcional
+.	dmg-builder	26.18.0	MIT	desenvolvimento
+.	dns-packet	5.6.1	MIT	execução ou opcional
+.	dotenv	16.6.1	BSD-2-Clause	desenvolvimento
+.	dotenv-expand	11.0.7	BSD-2-Clause	desenvolvimento
+.	dunder-proto	1.0.1	MIT	execução ou opcional
+.	duplexer2	0.1.4	BSD-3-Clause	execução ou opcional
+.	ecdsa-sig-formatter	1.0.11	Apache-2.0	execução ou opcional
+.	ee-first	1.1.1	MIT	execução ou opcional
+.	ejs	3.1.10	Apache-2.0	desenvolvimento
+.	electron	45.6.1	MIT	desenvolvimento
+.	electron-builder	26.18.0	MIT	desenvolvimento
+.	electron-builder-squirrel-windows	26.18.0	MIT	desenvolvimento
+.	electron-log	5.4.4	MIT	execução ou opcional
+.	electron-publish	26.18.0	MIT	desenvolvimento
+.	electron-updater	6.8.11	MIT	execução ou opcional
+.	electron-winstaller	5.4.0	MIT	desenvolvimento
+.	emoji-regex	8.0.0	MIT	execução ou opcional
+.	encodeurl	2.0.0	MIT	execução ou opcional
+.	end-of-stream	1.4.5	MIT	execução ou opcional
+.	entities	8.1.0	BSD-2-Clause	desenvolvimento
+.	env-paths	2.2.1	MIT	desenvolvimento
+.	env-paths	3.0.0	MIT	desenvolvimento
+.	err-code	2.0.3	MIT	desenvolvimento
+.	es-define-property	1.0.1	MIT	execução ou opcional
+.	es-errors	1.3.0	MIT	execução ou opcional
+.	es-object-atoms	1.1.1	MIT	execução ou opcional
+.	es-set-tostringtag	2.1.0	MIT	desenvolvimento
+.	esbuild	0.28.2	MIT	desenvolvimento
+.	escalade	3.2.0	MIT	desenvolvimento
+.	escape-html	1.0.3	MIT	execução ou opcional
+.	etag	1.8.1	MIT	execução ou opcional
+.	eventemitter3	5.0.4	MIT	execução ou opcional
+.	exceljs	4.4.0	MIT	execução ou opcional
+.	exponential-backoff	3.1.3	Apache-2.0	desenvolvimento
+.	express	5.3.0	MIT	execução ou opcional
+.	express-rate-limit	8.7.5	MIT	execução ou opcional
+.	extend	3.0.2	MIT	execução ou opcional
+.	fast-csv	4.3.6	MIT	execução ou opcional
+.	fast-deep-equal	3.1.3	MIT	execução ou opcional
+.	fast-glob	3.3.3	MIT	desenvolvimento
+.	fast-safe-stringify	2.1.1	MIT	desenvolvimento
+.	fast-uri	3.1.9	BSD-3-Clause	desenvolvimento
+.	fastq	1.20.3	ISC	desenvolvimento
+.	fdir	6.5.0	MIT	desenvolvimento
+.	fetch-blob	3.2.0	MIT	execução ou opcional
+.	file-type	21.3.4	MIT	execução ou opcional
+.	filelist	1.0.6	Apache-2.0	desenvolvimento
+.	fill-range	7.1.1	MIT	desenvolvimento
+.	finalhandler	2.1.1	MIT	execução ou opcional
+.	find-up	4.1.0	MIT	execução ou opcional
+.	form-data	4.0.6	MIT	desenvolvimento
+.	formdata-polyfill	4.0.10	MIT	execução ou opcional
+.	formidable	3.5.4	MIT	desenvolvimento
+.	forwarded	0.2.0	MIT	execução ou opcional
+.	fresh	2.0.0	MIT	execução ou opcional
+.	fs-constants	1.0.0	MIT	execução ou opcional
+.	fs-extra	10.1.0	MIT	execução ou opcional
+.	fs-extra	11.3.1	MIT	execução ou opcional
+.	fs-extra	11.4.1	MIT	desenvolvimento
+.	fs-extra	7.0.1	MIT	desenvolvimento
+.	fs-extra	9.1.0	MIT	desenvolvimento
+.	fsevents	2.3.3	MIT	desenvolvimento
+.	function-bind	1.1.2	MIT	execução ou opcional
+.	gaxios	7.3.1	Apache-2.0	execução ou opcional
+.	gcp-metadata	9.0.3	Apache-2.0	execução ou opcional
+.	get-caller-file	2.0.5	ISC	execução ou opcional
+.	get-east-asian-width	1.7.0	MIT	desenvolvimento
+.	get-intrinsic	1.3.0	MIT	execução ou opcional
+.	get-proto	1.0.1	MIT	execução ou opcional
+.	glob	14.0.8	BlueOak-1.0.0	execução ou opcional
+.	glob-parent	5.1.2	ISC	desenvolvimento
+.	globby	16.2.4	MIT	desenvolvimento
+.	google-auth-library	11.0.2	Apache-2.0	execução ou opcional
+.	google-logging-utils	2.0.1	Apache-2.0	execução ou opcional
+.	googleapis-common	9.0.4	Apache-2.0	execução ou opcional
+.	gopd	1.2.0	MIT	execução ou opcional
+.	graceful-fs	4.2.11	ISC	execução ou opcional
+.	has-flag	4.0.0	MIT	desenvolvimento
+.	has-symbols	1.1.0	MIT	execução ou opcional
+.	has-tostringtag	1.0.2	MIT	desenvolvimento
+.	hashery	1.5.1	MIT	execução ou opcional
+.	hasown	2.0.4	MIT	execução ou opcional
+.	hookified	1.15.1	MIT	execução ou opcional
+.	hookified	2.2.0	MIT	execução ou opcional
+.	hosted-git-info	4.1.0	ISC	desenvolvimento
+.	http-errors	2.0.1	MIT	execução ou opcional
+.	http-proxy-agent	7.0.2	MIT	desenvolvimento
+.	https-proxy-agent	7.0.6	MIT	execução ou opcional
+.	husky	9.1.7	MIT	desenvolvimento
+.	iconv-lite	0.7.3	MIT	execução ou opcional
+.	ieee754	1.2.1	BSD-3-Clause	execução ou opcional
+.	ignore	7.0.5	MIT	desenvolvimento
+.	immediate	3.0.6	MIT	execução ou opcional
+.	inherits	2.0.4	ISC	execução ou opcional
+.	ip-address	10.7.4	MIT	execução ou opcional
+.	ipaddr.js	1.9.1	MIT	execução ou opcional
+.	is-alphabetical	2.0.1	MIT	desenvolvimento
+.	is-alphanumerical	2.0.1	MIT	desenvolvimento
+.	is-decimal	2.0.1	MIT	desenvolvimento
+.	is-extglob	2.1.1	MIT	desenvolvimento
+.	is-fullwidth-code-point	3.0.0	MIT	execução ou opcional
+.	is-glob	4.0.3	MIT	desenvolvimento
+.	is-hexadecimal	2.0.1	MIT	desenvolvimento
+.	is-number	7.0.0	MIT	desenvolvimento
+.	is-path-inside	4.0.0	MIT	desenvolvimento
+.	is-promise	4.0.0	MIT	execução ou opcional
+.	isarray	1.0.0	MIT	execução ou opcional
+.	isbinaryfile	4.0.10	MIT	desenvolvimento
+.	isbinaryfile	5.0.7	MIT	desenvolvimento
+.	isexe	2.0.0	ISC	desenvolvimento
+.	isexe	3.1.5	BlueOak-1.0.0	desenvolvimento
+.	isexe	4.0.0	BlueOak-1.0.0	desenvolvimento
+.	jake	10.9.4	Apache-2.0	desenvolvimento
+.	jiti	2.7.0	MIT	desenvolvimento
+.	js-yaml	4.3.2	MIT	desenvolvimento
+.	js-yaml	4.3.2	MIT	execução ou opcional
+.	js-yaml	5.5.0	MIT	desenvolvimento
+.	json-bigint	1.0.0	MIT	execução ou opcional
+.	json-schema-traverse	1.0.0	MIT	desenvolvimento
+.	json5	2.2.3	MIT	desenvolvimento
+.	jsonc-parser	3.3.1	MIT	desenvolvimento
+.	jsonfile	4.0.0	MIT	desenvolvimento
+.	jsonfile	6.2.1	MIT	execução ou opcional
+.	jsonpointer	5.0.1	MIT	desenvolvimento
+.	jsonwebtoken	9.0.3	MIT	execução ou opcional
+.	jszip	3.10.2	(MIT OR GPL-3.0-or-later)	execução ou opcional
+.	jwa	2.0.1	MIT	execução ou opcional
+.	jws	4.0.1	MIT	execução ou opcional
+.	katex	0.18.10	MIT	desenvolvimento
+.	keyv	5.6.0	MIT	execução ou opcional
+.	lazy-val	1.0.5	MIT	execução ou opcional
+.	lazystream	1.0.1	MIT	execução ou opcional
+.	libphonenumber-js	1.13.18	MIT	execução ou opcional
+.	libsignal	6.0.0	GPL-3.0	execução ou opcional
+.	lie	3.3.0	MIT	execução ou opcional
+.	linkify-it	6.1.0	MIT	desenvolvimento
+.	lint-staged	17.6.3	MIT	desenvolvimento
+.	locate-path	5.0.0	MIT	execução ou opcional
+.	lodash	4.18.1	MIT	desenvolvimento
+.	lodash.defaults	4.2.0	MIT	execução ou opcional
+.	lodash.difference	4.5.0	MIT	execução ou opcional
+.	lodash.escaperegexp	4.1.2	MIT	execução ou opcional
+.	lodash.flatten	4.4.0	MIT	execução ou opcional
+.	lodash.groupby	4.6.0	MIT	execução ou opcional
+.	lodash.includes	4.3.0	MIT	execução ou opcional
+.	lodash.isboolean	3.0.3	MIT	execução ou opcional
+.	lodash.isequal	4.5.0	MIT	execução ou opcional
+.	lodash.isfunction	3.0.9	MIT	execução ou opcional
+.	lodash.isinteger	4.0.4	MIT	execução ou opcional
+.	lodash.isnil	4.0.0	MIT	execução ou opcional
+.	lodash.isnumber	3.0.3	MIT	execução ou opcional
+.	lodash.isplainobject	4.0.6	MIT	execução ou opcional
+.	lodash.isstring	4.0.1	MIT	execução ou opcional
+.	lodash.isundefined	3.0.1	MIT	execução ou opcional
+.	lodash.once	4.1.1	MIT	execução ou opcional
+.	lodash.union	4.6.0	MIT	execução ou opcional
+.	lodash.uniq	4.5.0	MIT	execução ou opcional
+.	long	5.3.2	Apache-2.0	execução ou opcional
+.	lru-cache	11.5.2	BlueOak-1.0.0	execução ou opcional
+.	lru-cache	11.5.3	BlueOak-1.0.0	execução ou opcional
+.	lru-cache	6.0.0	ISC	desenvolvimento
+.	markdown-it	15.0.3	MIT	desenvolvimento
+.	markdownlint	0.42.2	MIT	desenvolvimento
+.	markdownlint-cli2	0.24.2	MIT	desenvolvimento
+.	markdownlint-cli2-formatter-default	0.0.6	MIT	desenvolvimento
+.	math-intrinsics	1.1.0	MIT	execução ou opcional
+.	mdurl	2.1.0	MIT	desenvolvimento
+.	media-typer	1.1.1	MIT	execução ou opcional
+.	media-typer	2.0.0	MIT	execução ou opcional
+.	merge-descriptors	2.0.0	MIT	execução ou opcional
+.	merge2	1.4.1	MIT	desenvolvimento
+.	methods	1.1.2	MIT	desenvolvimento
+.	micromark	4.0.3	MIT	desenvolvimento
+.	micromark-core-commonmark	2.0.4	MIT	desenvolvimento
+.	micromark-extension-directive	4.0.0	MIT	desenvolvimento
+.	micromark-extension-gfm-autolink-literal	2.1.0	MIT	desenvolvimento
+.	micromark-extension-gfm-footnote	2.1.0	MIT	desenvolvimento
+.	micromark-extension-gfm-table	2.1.2	MIT	desenvolvimento
+.	micromark-extension-math	3.1.0	MIT	desenvolvimento
+.	micromark-factory-destination	2.0.1	MIT	desenvolvimento
+.	micromark-factory-label	2.0.1	MIT	desenvolvimento
+.	micromark-factory-space	2.1.0	MIT	desenvolvimento
+.	micromark-factory-title	2.0.1	MIT	desenvolvimento
+.	micromark-factory-whitespace	2.0.1	MIT	desenvolvimento
+.	micromark-util-character	2.1.1	MIT	desenvolvimento
+.	micromark-util-chunked	2.0.1	MIT	desenvolvimento
+.	micromark-util-classify-character	2.0.1	MIT	desenvolvimento
+.	micromark-util-combine-extensions	2.0.1	MIT	desenvolvimento
+.	micromark-util-decode-numeric-character-reference	2.0.2	MIT	desenvolvimento
+.	micromark-util-edit-map	1.0.0	MIT	desenvolvimento
+.	micromark-util-encode	2.0.1	MIT	desenvolvimento
+.	micromark-util-html-tag-name	2.0.1	MIT	desenvolvimento
+.	micromark-util-normalize-identifier	2.0.1	MIT	desenvolvimento
+.	micromark-util-resolve-all	2.0.1	MIT	desenvolvimento
+.	micromark-util-sanitize-uri	2.0.1	MIT	desenvolvimento
+.	micromark-util-subtokenize	2.1.0	MIT	desenvolvimento
+.	micromark-util-symbol	2.0.1	MIT	desenvolvimento
+.	micromark-util-types	2.0.3	MIT	desenvolvimento
+.	micromatch	4.0.8	MIT	desenvolvimento
+.	mime	2.6.0	MIT	desenvolvimento
+.	mime-db	1.52.0	MIT	desenvolvimento
+.	mime-db	1.54.0	MIT	execução ou opcional
+.	mime-types	2.1.35	MIT	desenvolvimento
+.	mime-types	3.0.2	MIT	execução ou opcional
+.	minimatch	11.0.10	BlueOak-1.0.0	execução ou opcional
+.	minimist	1.2.8	MIT	desenvolvimento
+.	minipass	7.1.3	BlueOak-1.0.0	execução ou opcional
+.	mkdirp	0.5.6	MIT	desenvolvimento
+.	ms	2.1.3	MIT	execução ou opcional
+.	multicast-dns	7.2.5	MIT	execução ou opcional
+.	music-metadata	11.16.1	MIT	execução ou opcional
+.	negotiator	1.0.0	MIT	execução ou opcional
+.	node-abi	4.40.0	MIT	desenvolvimento
+.	node-addon-api	8.9.0	MIT	execução ou opcional
+.	node-api-version	0.2.1	MIT	desenvolvimento
+.	node-domexception	1.0.0	MIT	execução ou opcional
+.	node-fetch	3.3.2	MIT	execução ou opcional
+.	node-gyp	12.4.0	MIT	desenvolvimento
+.	node-int64	0.4.0	MIT	execução ou opcional
+.	nopt	9.0.0	ISC	desenvolvimento
+.	normalize-path	3.0.0	MIT	execução ou opcional
+.	object-assign	4.1.1	MIT	execução ou opcional
+.	object-inspect	1.13.4	MIT	execução ou opcional
+.	on-exit-leak-free	2.1.2	MIT	execução ou opcional
+.	on-finished	2.4.1	MIT	execução ou opcional
+.	once	1.4.0	ISC	execução ou opcional
+.	oxfmt	0.81.0	MIT	desenvolvimento
+.	oxlint	1.96.0	MIT	desenvolvimento
+.	p-limit	2.3.0	MIT	execução ou opcional
+.	p-locate	4.1.0	MIT	execução ou opcional
+.	p-queue	9.3.2	MIT	execução ou opcional
+.	p-timeout	7.0.1	MIT	execução ou opcional
+.	p-try	2.2.0	MIT	execução ou opcional
+.	pako	1.0.11	(MIT AND Zlib)	execução ou opcional
+.	parse-entities	4.0.2	MIT	desenvolvimento
+.	parseurl	1.3.3	MIT	execução ou opcional
+.	path-exists	4.0.0	MIT	execução ou opcional
+.	path-key	3.1.1	MIT	desenvolvimento
+.	path-scurry	3.0.0	BlueOak-1.0.0	execução ou opcional
+.	path-to-regexp	8.4.2	MIT	execução ou opcional
+.	pe-library	0.4.1	MIT	desenvolvimento
+.	picocolors	1.1.1	ISC	desenvolvimento
+.	picomatch	2.3.2	MIT	desenvolvimento
+.	picomatch	4.0.7	MIT	desenvolvimento
+.	pino	9.14.0	MIT	execução ou opcional
+.	pino-abstract-transport	2.0.0	MIT	execução ou opcional
+.	pino-std-serializers	7.1.0	MIT	execução ou opcional
+.	pkijs	3.4.3	BSD-3-Clause	desenvolvimento
+.	plist	3.1.0	MIT	desenvolvimento
+.	pngjs	5.0.0	MIT	execução ou opcional
+.	posthog-node	6.4.2	MIT	execução ou opcional
+.	postject	1.0.0-alpha.6	MIT	desenvolvimento
+.	proc-log	6.1.0	ISC	desenvolvimento
+.	process-nextick-args	2.0.1	MIT	execução ou opcional
+.	process-warning	5.0.0	MIT	execução ou opcional
+.	progress	2.0.3	MIT	desenvolvimento
+.	promise-retry	2.0.1	MIT	desenvolvimento
+.	proper-lockfile	4.1.2	MIT	desenvolvimento
+.	protobufjs	7.6.6	BSD-3-Clause	execução ou opcional
+.	proxy-addr	2.0.8	MIT	execução ou opcional
+.	punycode.js	2.3.1	MIT	desenvolvimento
+.	pvtsutils	1.3.6	MIT	desenvolvimento
+.	pvutils	1.2.0	MIT	desenvolvimento
+.	qified	0.10.1	MIT	execução ou opcional
+.	qrcode	1.5.4	MIT	execução ou opcional
+.	qs	6.17.1	BSD-3-Clause	execução ou opcional
+.	queue-microtask	1.2.3	MIT	desenvolvimento
+.	quick-format-unescaped	4.0.4	MIT	execução ou opcional
+.	range-parser	1.3.0	MIT	execução ou opcional
+.	raw-body	3.0.2	MIT	execução ou opcional
+.	re2js	2.9.1	MIT	desenvolvimento
+.	read-binary-file-arch	1.0.6	MIT	desenvolvimento
+.	readable-stream	2.3.8	MIT	execução ou opcional
+.	readable-stream	3.6.2	MIT	execução ou opcional
+.	readdir-glob	1.1.3	Apache-2.0	execução ou opcional
+.	real-require	0.2.0	MIT	execução ou opcional
+.	require-directory	2.1.1	MIT	execução ou opcional
+.	require-from-string	2.0.2	MIT	desenvolvimento
+.	require-main-filename	2.0.0	ISC	execução ou opcional
+.	resedit	1.7.2	MIT	desenvolvimento
+.	retry	0.12.0	MIT	desenvolvimento
+.	reusify	1.1.0	MIT	desenvolvimento
+.	rimraf	2.6.3	ISC	desenvolvimento
+.	router	2.2.0	MIT	execução ou opcional
+.	run-parallel	1.2.0	MIT	desenvolvimento
+.	safe-buffer	5.1.2	MIT	execução ou opcional
+.	safe-buffer	5.2.1	MIT	execução ou opcional
+.	safe-stable-stringify	2.5.0	MIT	execução ou opcional
+.	safer-buffer	2.1.2	MIT	execução ou opcional
+.	sanitize-filename	1.6.4	WTFPL OR ISC	desenvolvimento
+.	sax	1.6.0	BlueOak-1.0.0	execução ou opcional
+.	saxes	5.0.1	ISC	execução ou opcional
+.	semver	5.7.2	ISC	desenvolvimento
+.	semver	7.7.4	ISC	desenvolvimento
+.	semver	7.7.4	ISC	execução ou opcional
+.	semver	7.8.6	ISC	execução ou opcional
+.	send	1.2.1	MIT	execução ou opcional
+.	serve-static	2.2.1	MIT	execução ou opcional
+.	set-blocking	2.0.0	ISC	execução ou opcional
+.	setimmediate	1.0.5	MIT	execução ou opcional
+.	setprototypeof	1.2.0	ISC	execução ou opcional
+.	sharp	0.35.6	Apache-2.0	execução ou opcional
+.	shebang-command	2.0.0	MIT	desenvolvimento
+.	shebang-regex	3.0.0	MIT	desenvolvimento
+.	side-channel	1.1.1	MIT	execução ou opcional
+.	side-channel-list	1.0.1	MIT	execução ou opcional
+.	side-channel-map	1.0.1	MIT	execução ou opcional
+.	side-channel-weakmap	1.0.2	MIT	execução ou opcional
+.	signal-exit	3.0.7	ISC	desenvolvimento
+.	simple-update-notifier	2.0.0	MIT	desenvolvimento
+.	slash	5.1.0	MIT	desenvolvimento
+.	smol-toml	1.9.1	BSD-3-Clause	desenvolvimento
+.	sonic-boom	4.2.1	MIT	execução ou opcional
+.	source-map	0.6.1	BSD-3-Clause	desenvolvimento
+.	source-map-support	0.5.21	MIT	desenvolvimento
+.	split2	4.2.0	ISC	execução ou opcional
+.	stat-mode	1.0.0	MIT	desenvolvimento
+.	statuses	2.0.2	MIT	execução ou opcional
+.	string-argv	0.4.0	MIT	desenvolvimento
+.	string-width	4.2.3	MIT	execução ou opcional
+.	string-width	8.3.0	MIT	desenvolvimento
+.	string_decoder	1.1.1	MIT	execução ou opcional
+.	string_decoder	1.3.0	MIT	execução ou opcional
+.	strip-ansi	6.0.1	MIT	execução ou opcional
+.	strip-ansi	7.2.0	MIT	desenvolvimento
+.	strtok3	10.3.5	MIT	execução ou opcional
+.	sumchecker	3.0.1	Apache-2.0	desenvolvimento
+.	superagent	10.4.2	MIT	desenvolvimento
+.	supertest	7.3.2	MIT	desenvolvimento
+.	supports-color	7.2.0	MIT	desenvolvimento
+.	tar	8.1.8	BlueOak-1.0.0	desenvolvimento
+.	tar-stream	2.2.0	MIT	execução ou opcional
+.	temp	0.9.4	MIT	desenvolvimento
+.	temp-file	3.4.0	MIT	desenvolvimento
+.	thread-stream	3.2.0	MIT	execução ou opcional
+.	thunky	1.1.0	MIT	execução ou opcional
+.	tiny-async-pool	1.3.0	MIT	desenvolvimento
+.	tiny-typed-emitter	2.1.0	MIT	execução ou opcional
+.	tinyexec	1.4.0	MIT	desenvolvimento
+.	tinyglobby	0.2.15	MIT	desenvolvimento
+.	tinypool	2.2.0	MIT	desenvolvimento
+.	tmp	0.2.7	MIT	execução ou opcional
+.	tmp-promise	3.0.3	MIT	desenvolvimento
+.	to-regex-range	5.0.1	MIT	desenvolvimento
+.	toidentifier	1.0.1	MIT	execução ou opcional
+.	token-types	6.1.2	MIT	execução ou opcional
+.	truncate-utf8-bytes	1.0.2	WTFPL	desenvolvimento
+.	tslib	2.8.1	0BSD	execução ou opcional
+.	tsx	4.23.15	MIT	desenvolvimento
+.	type-is	2.1.0	MIT	execução ou opcional
+.	typescript	7.0.2	Apache-2.0	desenvolvimento
+.	uc.micro	3.0.0	MIT	desenvolvimento
+.	uint8array-extras	1.5.0	MIT	execução ou opcional
+.	undici	6.29.1	MIT	desenvolvimento
+.	undici	7.30.1	MIT	desenvolvimento
+.	undici-types	7.18.2	MIT	desenvolvimento
+.	undici-types	8.9.0	MIT	execução ou opcional
+.	unicorn-magic	0.4.1	MIT	desenvolvimento
+.	universalify	0.1.2	MIT	desenvolvimento
+.	universalify	2.0.1	MIT	execução ou opcional
+.	unpipe	1.0.0	MIT	execução ou opcional
+.	unzipper	0.12.5	MIT	execução ou opcional
+.	url-template	2.0.8	BSD	execução ou opcional
+.	utf8-byte-length	1.0.5	(WTFPL OR MIT)	desenvolvimento
+.	util-deprecate	1.0.2	MIT	execução ou opcional
+.	uuid	11.1.1	MIT	execução ou opcional
+.	vary	1.1.2	MIT	execução ou opcional
+.	web-streams-polyfill	3.3.3	MIT	execução ou opcional
+.	webcrypto-core	1.9.2	MIT	desenvolvimento
+.	whatsapp-rust-bridge	0.5.4	MIT	execução ou opcional
+.	which	2.0.2	ISC	desenvolvimento
+.	which	5.0.0	ISC	desenvolvimento
+.	which	6.0.1	ISC	desenvolvimento
+.	which-module	2.0.1	ISC	execução ou opcional
+.	win-guid	0.2.1	MIT	execução ou opcional
+.	wrap-ansi	6.2.0	MIT	execução ou opcional
+.	wrap-ansi	7.0.0	MIT	desenvolvimento
+.	wrappy	1.0.2	ISC	execução ou opcional
+.	ws	8.23.1	MIT	execução ou opcional
+.	xmlbuilder	15.1.1	MIT	desenvolvimento
+.	xmlchars	2.2.0	MIT	execução ou opcional
+.	y18n	4.0.3	ISC	execução ou opcional
+.	y18n	5.0.8	ISC	desenvolvimento
+.	yallist	4.0.0	ISC	desenvolvimento
+.	yaml	2.9.1	ISC	desenvolvimento
+.	yargs	15.4.1	MIT	execução ou opcional
+.	yargs	17.7.2	MIT	desenvolvimento
+.	yargs-parser	18.1.3	ISC	execução ou opcional
+.	yargs-parser	21.1.1	ISC	desenvolvimento
+.	zip-stream	4.1.1	MIT	execução ou opcional
+extensions/mercado-pago	mercadopago	3.7.0	REVISAR	execução ou opcional
+extensions/whatsapp	@arr/every	1.0.1	MIT	execução ou opcional
+extensions/whatsapp	@borewit/text-codec	0.2.3	MIT	execução ou opcional
+extensions/whatsapp	@bufbuild/protobuf	1.10.1	(Apache-2.0 AND BSD-3-Clause)	execução ou opcional
+extensions/whatsapp	@builderbot/bot	1.6.0	ISC	execução ou opcional
+extensions/whatsapp	@builderbot/provider-meta	1.6.0	ISC	execução ou opcional
+extensions/whatsapp	@builderbot/provider-voice	1.6.0	ISC	execução ou opcional
+extensions/whatsapp	@datastructures-js/deque	1.0.8	MIT	execução ou opcional
+extensions/whatsapp	@emnapi/runtime	1.11.3	MIT	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/darwin-arm64	4.1.5	https://git.ffmpeg.org/gitweb/ffmpeg.git/blob_plain/HEAD:/LICENSE.md	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/darwin-x64	4.1.0	LGPL-2.1	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/ffmpeg	1.1.0	LGPL-2.1	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/linux-arm	4.1.3	GPLv3	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/linux-arm64	4.1.4	GPLv3	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/linux-ia32	4.1.0	GPLv3	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/linux-x64	4.1.0	GPLv3	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/win32-ia32	4.1.0	GPLv3	execução ou opcional
+extensions/whatsapp	@ffmpeg-installer/win32-x64	4.1.0	GPLv3	execução ou opcional
+extensions/whatsapp	@img/colour	1.1.0	MIT	execução ou opcional
+extensions/whatsapp	@img/sharp-darwin-arm64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-darwin-x64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-freebsd-wasm32	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-darwin-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-darwin-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linux-arm	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linux-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linux-ppc64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linux-riscv64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linux-s390x	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linux-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linuxmusl-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-libvips-linuxmusl-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-linux-arm	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-linux-arm64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-linux-ppc64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-linux-riscv64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-linux-s390x	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-linux-x64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-linuxmusl-arm64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-linuxmusl-x64	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-wasm32	0.35.6	Apache-2.0 AND LGPL-3.0-or-later AND MIT	execução ou opcional
+extensions/whatsapp	@img/sharp-webcontainers-wasm32	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	@img/sharp-win32-arm64	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-win32-ia32	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@img/sharp-win32-x64	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+extensions/whatsapp	@ioredis/commands	1.10.0	MIT	execução ou opcional
+extensions/whatsapp	@livekit/mutex	1.1.1	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/protocol	1.56.0	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/rtc-ffi-bindings	0.12.73	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/rtc-ffi-bindings-darwin-arm64	0.12.73	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/rtc-ffi-bindings-darwin-x64	0.12.73	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/rtc-ffi-bindings-linux-arm64-gnu	0.12.73	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/rtc-ffi-bindings-linux-x64-gnu	0.12.73	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/rtc-ffi-bindings-win32-x64-msvc	0.12.73	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/rtc-node	0.13.35	Apache-2.0	execução ou opcional
+extensions/whatsapp	@livekit/typed-emitter	3.0.0	MIT	execução ou opcional
+extensions/whatsapp	@pinojs/redact	0.4.0	MIT	execução ou opcional
+extensions/whatsapp	@polka/url	0.5.0	MIT	execução ou opcional
+extensions/whatsapp	@roamhq/wrtc	0.10.0	BSD-2-Clause	execução ou opcional
+extensions/whatsapp	@roamhq/wrtc-darwin-arm64	0.10.0	BSD-2-Clause	execução ou opcional
+extensions/whatsapp	@roamhq/wrtc-darwin-x64	0.10.0	BSD-2-Clause	execução ou opcional
+extensions/whatsapp	@roamhq/wrtc-linux-arm64	0.10.0	BSD-2-Clause	execução ou opcional
+extensions/whatsapp	@roamhq/wrtc-linux-x64	0.10.0	BSD-2-Clause	execução ou opcional
+extensions/whatsapp	@roamhq/wrtc-win32-x64	0.10.0	BSD-2-Clause	execução ou opcional
+extensions/whatsapp	@tokenizer/inflate	0.6.1	MIT	execução ou opcional
+extensions/whatsapp	@tokenizer/token	0.3.0	MIT	execução ou opcional
+extensions/whatsapp	agent-base	6.0.2	MIT	execução ou opcional
+extensions/whatsapp	async	0.2.10	REVISAR	execução ou opcional
+extensions/whatsapp	asynckit	0.4.0	MIT	execução ou opcional
+extensions/whatsapp	atomic-sleep	1.0.0	MIT	execução ou opcional
+extensions/whatsapp	axios	1.22.0	MIT	execução ou opcional
+extensions/whatsapp	body-parser	2.4.0	MIT	execução ou opcional
+extensions/whatsapp	bytes	3.1.2	MIT	execução ou opcional
+extensions/whatsapp	call-bind-apply-helpers	1.0.2	MIT	execução ou opcional
+extensions/whatsapp	call-bound	1.0.4	MIT	execução ou opcional
+extensions/whatsapp	cluster-key-slot	1.1.1	Apache-2.0	execução ou opcional
+extensions/whatsapp	colorette	2.0.20	MIT	execução ou opcional
+extensions/whatsapp	combined-stream	1.0.8	MIT	execução ou opcional
+extensions/whatsapp	content-type	2.1.0	MIT	execução ou opcional
+extensions/whatsapp	cors	2.8.6	MIT	execução ou opcional
+extensions/whatsapp	dateformat	4.6.3	MIT	execução ou opcional
+extensions/whatsapp	debug	4.4.3	MIT	execução ou opcional
+extensions/whatsapp	delayed-stream	1.0.0	MIT	execução ou opcional
+extensions/whatsapp	denque	2.1.0	Apache-2.0	execução ou opcional
+extensions/whatsapp	depd	2.0.0	MIT	execução ou opcional
+extensions/whatsapp	detect-libc	2.1.2	Apache-2.0	execução ou opcional
+extensions/whatsapp	domexception	4.0.0	MIT	execução ou opcional
+extensions/whatsapp	dunder-proto	1.0.1	MIT	execução ou opcional
+extensions/whatsapp	ee-first	1.1.1	MIT	execução ou opcional
+extensions/whatsapp	end-of-stream	1.4.5	MIT	execução ou opcional
+extensions/whatsapp	es-define-property	1.0.1	MIT	execução ou opcional
+extensions/whatsapp	es-errors	1.3.0	MIT	execução ou opcional
+extensions/whatsapp	es-object-atoms	1.1.2	MIT	execução ou opcional
+extensions/whatsapp	es-set-tostringtag	2.1.0	MIT	execução ou opcional
+extensions/whatsapp	fast-copy	4.3.4	MIT	execução ou opcional
+extensions/whatsapp	fast-safe-stringify	2.1.1	MIT	execução ou opcional
+extensions/whatsapp	file-type	22.3.0	MIT	execução ou opcional
+extensions/whatsapp	fluent-ffmpeg	2.1.3	MIT	execução ou opcional
+extensions/whatsapp	follow-redirects	1.16.3	MIT	execução ou opcional
+extensions/whatsapp	form-data	4.0.7	MIT	execução ou opcional
+extensions/whatsapp	function-bind	1.1.2	MIT	execução ou opcional
+extensions/whatsapp	get-intrinsic	1.3.0	MIT	execução ou opcional
+extensions/whatsapp	get-proto	1.0.1	MIT	execução ou opcional
+extensions/whatsapp	gopd	1.2.0	MIT	execução ou opcional
+extensions/whatsapp	has-symbols	1.1.0	MIT	execução ou opcional
+extensions/whatsapp	has-tostringtag	1.0.2	MIT	execução ou opcional
+extensions/whatsapp	hasown	2.0.4	MIT	execução ou opcional
+extensions/whatsapp	help-me	5.0.0	MIT	execução ou opcional
+extensions/whatsapp	http-errors	2.0.1	MIT	execução ou opcional
+extensions/whatsapp	https-proxy-agent	5.0.1	MIT	execução ou opcional
+extensions/whatsapp	iconv-lite	0.7.3	MIT	execução ou opcional
+extensions/whatsapp	ieee754	1.2.1	BSD-3-Clause	execução ou opcional
+extensions/whatsapp	inherits	2.0.4	ISC	execução ou opcional
+extensions/whatsapp	ioredis	5.11.1	MIT	execução ou opcional
+extensions/whatsapp	isexe	2.0.0	ISC	execução ou opcional
+extensions/whatsapp	jose	5.10.0	MIT	execução ou opcional
+extensions/whatsapp	joycon	3.1.1	MIT	execução ou opcional
+extensions/whatsapp	livekit-server-sdk	2.20.2	Apache-2.0	execução ou opcional
+extensions/whatsapp	matchit	1.1.0	MIT	execução ou opcional
+extensions/whatsapp	math-intrinsics	1.1.0	MIT	execução ou opcional
+extensions/whatsapp	media-typer	1.1.1	MIT	execução ou opcional
+extensions/whatsapp	mime-db	1.52.0	MIT	execução ou opcional
+extensions/whatsapp	mime-db	1.54.0	MIT	execução ou opcional
+extensions/whatsapp	mime-types	2.1.35	MIT	execução ou opcional
+extensions/whatsapp	mime-types	3.0.2	MIT	execução ou opcional
+extensions/whatsapp	minimist	1.2.8	MIT	execução ou opcional
+extensions/whatsapp	ms	2.1.3	MIT	execução ou opcional
+extensions/whatsapp	object-assign	4.1.1	MIT	execução ou opcional
+extensions/whatsapp	object-inspect	1.14.0	MIT	execução ou opcional
+extensions/whatsapp	on-exit-leak-free	2.1.2	MIT	execução ou opcional
+extensions/whatsapp	on-finished	2.4.2	MIT	execução ou opcional
+extensions/whatsapp	once	1.4.0	ISC	execução ou opcional
+extensions/whatsapp	openai	6.49.0	Apache-2.0	execução ou opcional
+extensions/whatsapp	picocolors	1.1.1	ISC	execução ou opcional
+extensions/whatsapp	pino	9.14.0	MIT	execução ou opcional
+extensions/whatsapp	pino-abstract-transport	2.0.0	MIT	execução ou opcional
+extensions/whatsapp	pino-abstract-transport	3.0.0	MIT	execução ou opcional
+extensions/whatsapp	pino-pretty	13.2.0	MIT	execução ou opcional
+extensions/whatsapp	pino-std-serializers	7.1.0	MIT	execução ou opcional
+extensions/whatsapp	polka	0.5.2	MIT	execução ou opcional
+extensions/whatsapp	process-warning	5.1.1	MIT	execução ou opcional
+extensions/whatsapp	pump	3.0.4	MIT	execução ou opcional
+extensions/whatsapp	qs	6.17.2	BSD-3-Clause	execução ou opcional
+extensions/whatsapp	queue-promise	2.2.1	MIT	execução ou opcional
+extensions/whatsapp	quick-format-unescaped	4.0.4	MIT	execução ou opcional
+extensions/whatsapp	raw-body	3.0.2	MIT	execução ou opcional
+extensions/whatsapp	real-require	0.2.0	MIT	execução ou opcional
+extensions/whatsapp	redis-errors	1.2.0	MIT	execução ou opcional
+extensions/whatsapp	redis-parser	3.0.0	MIT	execução ou opcional
+extensions/whatsapp	safe-stable-stringify	2.5.0	MIT	execução ou opcional
+extensions/whatsapp	safer-buffer	2.1.2	MIT	execução ou opcional
+extensions/whatsapp	secure-json-parse	4.1.1	BSD-3-Clause	execução ou opcional
+extensions/whatsapp	semver	7.8.6	ISC	execução ou opcional
+extensions/whatsapp	setprototypeof	1.2.0	ISC	execução ou opcional
+extensions/whatsapp	sharp	0.35.6	Apache-2.0	execução ou opcional
+extensions/whatsapp	side-channel	1.1.1	MIT	execução ou opcional
+extensions/whatsapp	side-channel-list	1.0.1	MIT	execução ou opcional
+extensions/whatsapp	side-channel-map	1.0.1	MIT	execução ou opcional
+extensions/whatsapp	side-channel-weakmap	1.0.2	MIT	execução ou opcional
+extensions/whatsapp	sonic-boom	4.2.1	MIT	execução ou opcional
+extensions/whatsapp	sonic-boom	5.0.2	MIT	execução ou opcional
+extensions/whatsapp	split2	4.2.0	ISC	execução ou opcional
+extensions/whatsapp	standard-as-callback	2.1.0	MIT	execução ou opcional
+extensions/whatsapp	statuses	2.0.2	MIT	execução ou opcional
+extensions/whatsapp	strip-json-comments	5.1.0	MIT	execução ou opcional
+extensions/whatsapp	strtok3	10.9.0	MIT	execução ou opcional
+extensions/whatsapp	thread-stream	3.2.0	MIT	execução ou opcional
+extensions/whatsapp	toidentifier	1.0.1	MIT	execução ou opcional
+extensions/whatsapp	token-types	6.2.0	MIT	execução ou opcional
+extensions/whatsapp	trouter	2.0.1	MIT	execução ou opcional
+extensions/whatsapp	tslib	2.9.1	0BSD	execução ou opcional
+extensions/whatsapp	type-is	2.1.0	MIT	execução ou opcional
+extensions/whatsapp	uint8array-extras	1.6.0	MIT	execução ou opcional
+extensions/whatsapp	unpipe	1.0.0	MIT	execução ou opcional
+extensions/whatsapp	vary	1.1.2	MIT	execução ou opcional
+extensions/whatsapp	webidl-conversions	7.0.0	BSD-2-Clause	execução ou opcional
+extensions/whatsapp	which	1.3.1	ISC	execução ou opcional
+extensions/whatsapp	wrappy	1.0.2	ISC	execução ou opcional
+frontend	@alloc/quick-lru	5.2.0	MIT	desenvolvimento
+frontend	@canvas/image-data	1.1.0	MIT	execução ou opcional
+frontend	@dnd-kit/abstract	0.5.3	MIT	execução ou opcional
+frontend	@dnd-kit/collision	0.5.3	MIT	execução ou opcional
+frontend	@dnd-kit/dom	0.5.3	MIT	execução ou opcional
+frontend	@dnd-kit/geometry	0.5.3	MIT	execução ou opcional
+frontend	@dnd-kit/react	0.5.3	MIT	execução ou opcional
+frontend	@dnd-kit/state	0.5.3	MIT	execução ou opcional
+frontend	@emnapi/core	1.11.3	MIT	desenvolvimento
+frontend	@emnapi/runtime	1.11.3	MIT	desenvolvimento
+frontend	@emnapi/runtime	1.11.3	MIT	execução ou opcional
+frontend	@emnapi/wasi-threads	1.2.3	MIT	desenvolvimento
+frontend	@floating-ui/core	1.8.0	MIT	execução ou opcional
+frontend	@floating-ui/dom	1.8.0	MIT	execução ou opcional
+frontend	@floating-ui/react-dom	2.1.9	MIT	execução ou opcional
+frontend	@floating-ui/utils	0.2.12	MIT	execução ou opcional
+frontend	@formatjs/fast-memoize	3.1.7	MIT	execução ou opcional
+frontend	@formatjs/icu-messageformat-parser	3.5.17	MIT	execução ou opcional
+frontend	@formatjs/icu-skeleton-parser	2.1.11	MIT	execução ou opcional
+frontend	@img/colour	1.1.0	MIT	execução ou opcional
+frontend	@img/sharp-darwin-arm64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-darwin-x64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-freebsd-wasm32	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-libvips-darwin-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-darwin-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linux-arm	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linux-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linux-ppc64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linux-riscv64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linux-s390x	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linux-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linuxmusl-arm64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-libvips-linuxmusl-x64	1.3.5	LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-linux-arm	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-linux-arm64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-linux-ppc64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-linux-riscv64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-linux-s390x	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-linux-x64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-linuxmusl-arm64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-linuxmusl-x64	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-wasm32	0.35.6	Apache-2.0 AND LGPL-3.0-or-later AND MIT	execução ou opcional
+frontend	@img/sharp-webcontainers-wasm32	0.35.6	Apache-2.0	execução ou opcional
+frontend	@img/sharp-win32-arm64	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-win32-ia32	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+frontend	@img/sharp-win32-x64	0.35.6	Apache-2.0 AND LGPL-3.0-or-later	execução ou opcional
+frontend	@jridgewell/gen-mapping	0.3.13	MIT	desenvolvimento
+frontend	@jridgewell/remapping	2.3.5	MIT	desenvolvimento
+frontend	@jridgewell/resolve-uri	3.1.2	MIT	desenvolvimento
+frontend	@jridgewell/sourcemap-codec	1.6.0	MIT	desenvolvimento
+frontend	@jridgewell/trace-mapping	0.3.31	MIT	desenvolvimento
+frontend	@napi-rs/wasm-runtime	1.2.2	MIT	desenvolvimento
+frontend	@next/env	16.5.0	MIT	execução ou opcional
+frontend	@next/safe-image-optimization	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-darwin-arm64	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-darwin-x64	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-freebsd-wasm	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-linux-arm64-gnu	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-linux-arm64-musl	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-linux-riscv64-gnu	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-linux-x64-gnu	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-linux-x64-musl	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-webcontainers-wasm	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-win32-arm64-msvc	0.0.5	MIT	execução ou opcional
+frontend	@next/safe-image-optimization-win32-x64-msvc	0.0.5	MIT	execução ou opcional
+frontend	@next/swc-darwin-arm64	16.5.0	MIT	execução ou opcional
+frontend	@next/swc-darwin-x64	16.5.0	MIT	execução ou opcional
+frontend	@next/swc-linux-arm64-gnu	16.5.0	MIT	execução ou opcional
+frontend	@next/swc-linux-arm64-musl	16.5.0	MIT	execução ou opcional
+frontend	@next/swc-linux-x64-gnu	16.5.0	MIT	execução ou opcional
+frontend	@next/swc-linux-x64-musl	16.5.0	MIT	execução ou opcional
+frontend	@next/swc-win32-arm64-msvc	16.5.0	MIT	execução ou opcional
+frontend	@next/swc-win32-x64-msvc	16.5.0	MIT	execução ou opcional
+frontend	@oxfmt/binding-android-arm-eabi	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-android-arm64	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-darwin-arm64	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-darwin-x64	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-freebsd-x64	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-arm-gnueabihf	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-arm-musleabihf	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-arm64-gnu	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-arm64-musl	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-ppc64-gnu	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-riscv64-gnu	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-riscv64-musl	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-s390x-gnu	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-x64-gnu	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-linux-x64-musl	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-openharmony-arm64	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-win32-arm64-msvc	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-win32-ia32-msvc	0.81.0	MIT	desenvolvimento
+frontend	@oxfmt/binding-win32-x64-msvc	0.81.0	MIT	desenvolvimento
+frontend	@oxlint/binding-android-arm-eabi	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-android-arm64	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-darwin-arm64	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-darwin-x64	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-freebsd-x64	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-arm-gnueabihf	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-arm-musleabihf	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-arm64-gnu	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-arm64-musl	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-ppc64-gnu	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-riscv64-gnu	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-riscv64-musl	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-s390x-gnu	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-x64-gnu	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-linux-x64-musl	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-openharmony-arm64	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-win32-arm64-msvc	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-win32-ia32-msvc	1.96.0	MIT	desenvolvimento
+frontend	@oxlint/binding-win32-x64-msvc	1.96.0	MIT	desenvolvimento
+frontend	@playwright/test	1.65.2	Apache-2.0	execução ou opcional
+frontend	@point-of-sale/codepage-encoder	3.0.2	MIT	execução ou opcional
+frontend	@point-of-sale/receipt-printer-encoder	4.0.1	MIT	execução ou opcional
+frontend	@posthog/browser-common	0.15.4	MIT	execução ou opcional
+frontend	@posthog/core	1.71.1	MIT	execução ou opcional
+frontend	@posthog/types	1.428.1	MIT	execução ou opcional
+frontend	@preact/signals-core	1.14.5	MIT	execução ou opcional
+frontend	@radix-ui/number	1.1.3	MIT	execução ou opcional
+frontend	@radix-ui/primitive	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-accessible-icon	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-accordion	1.3.1	MIT	execução ou opcional
+frontend	@radix-ui/react-alert-dialog	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-arrow	1.1.17	MIT	execução ou opcional
+frontend	@radix-ui/react-aspect-ratio	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-avatar	1.3.1	MIT	execução ou opcional
+frontend	@radix-ui/react-checkbox	1.4.1	MIT	execução ou opcional
+frontend	@radix-ui/react-collapsible	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-collection	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-compose-refs	1.1.5	MIT	execução ou opcional
+frontend	@radix-ui/react-context	1.3.0	MIT	execução ou opcional
+frontend	@radix-ui/react-context-menu	2.4.1	MIT	execução ou opcional
+frontend	@radix-ui/react-dialog	1.3.1	MIT	execução ou opcional
+frontend	@radix-ui/react-direction	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-dismissable-layer	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-dropdown-menu	2.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-focus-guards	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-focus-scope	1.3.1	MIT	execução ou opcional
+frontend	@radix-ui/react-form	0.3.0	MIT	execução ou opcional
+frontend	@radix-ui/react-hover-card	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-id	1.1.4	MIT	execução ou opcional
+frontend	@radix-ui/react-label	2.1.17	MIT	execução ou opcional
+frontend	@radix-ui/react-menu	2.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-menubar	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-navigation-menu	1.4.1	MIT	execução ou opcional
+frontend	@radix-ui/react-one-time-password-field	0.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-password-toggle-field	0.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-popover	1.3.1	MIT	execução ou opcional
+frontend	@radix-ui/react-popper	1.4.0	MIT	execução ou opcional
+frontend	@radix-ui/react-portal	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-presence	1.1.11	MIT	execução ou opcional
+frontend	@radix-ui/react-primitive	2.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-progress	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-radio-group	1.5.1	MIT	execução ou opcional
+frontend	@radix-ui/react-roving-focus	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-scroll-area	1.4.0	MIT	execução ou opcional
+frontend	@radix-ui/react-select	2.4.1	MIT	execução ou opcional
+frontend	@radix-ui/react-separator	1.2.0	MIT	execução ou opcional
+frontend	@radix-ui/react-slider	1.6.1	MIT	execução ou opcional
+frontend	@radix-ui/react-slot	1.5.0	MIT	execução ou opcional
+frontend	@radix-ui/react-switch	1.4.1	MIT	execução ou opcional
+frontend	@radix-ui/react-tabs	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-toast	1.3.1	MIT	execução ou opcional
+frontend	@radix-ui/react-toggle	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-toggle-group	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-toolbar	1.2.1	MIT	execução ou opcional
+frontend	@radix-ui/react-tooltip	1.4.1	MIT	execução ou opcional
+frontend	@radix-ui/react-use-callback-ref	1.1.5	MIT	execução ou opcional
+frontend	@radix-ui/react-use-controllable-state	1.3.0	MIT	execução ou opcional
+frontend	@radix-ui/react-use-effect-event	0.0.5	MIT	execução ou opcional
+frontend	@radix-ui/react-use-escape-keydown	1.1.6	MIT	execução ou opcional
+frontend	@radix-ui/react-use-is-hydrated	0.1.3	MIT	execução ou opcional
+frontend	@radix-ui/react-use-layout-effect	1.1.4	MIT	execução ou opcional
+frontend	@radix-ui/react-use-previous	1.1.4	MIT	execução ou opcional
+frontend	@radix-ui/react-use-rect	1.1.4	MIT	execução ou opcional
+frontend	@radix-ui/react-use-size	1.1.5	MIT	execução ou opcional
+frontend	@radix-ui/react-visually-hidden	1.2.13	MIT	execução ou opcional
+frontend	@radix-ui/rect	1.1.3	MIT	execução ou opcional
+frontend	@schummar/icu-type-parser	1.21.5	MIT	execução ou opcional
+frontend	@swc/helpers	0.5.24	Apache-2.0	execução ou opcional
+frontend	@tailwindcss/node	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-android-arm64	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-darwin-arm64	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-darwin-x64	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-freebsd-x64	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-linux-arm-gnueabihf	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-linux-arm64-gnu	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-linux-arm64-musl	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-linux-x64-gnu	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-linux-x64-musl	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-wasm32-wasi	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-win32-arm64-msvc	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/oxide-win32-x64-msvc	4.3.5	MIT	desenvolvimento
+frontend	@tailwindcss/postcss	4.3.5	MIT	desenvolvimento
+frontend	@tybys/wasm-util	0.10.3	MIT	desenvolvimento
+frontend	@types/node	26.6.11	MIT	desenvolvimento
+frontend	@types/react	19.3.3	MIT	execução ou opcional
+frontend	@types/react-dom	19.3.0	MIT	execução ou opcional
+frontend	@types/trusted-types	2.0.7	MIT	execução ou opcional
+frontend	@typescript/typescript-aix-ppc64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-darwin-arm64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-darwin-x64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-freebsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-freebsd-x64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-arm	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-arm64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-loong64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-mips64el	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-ppc64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-riscv64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-s390x	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-linux-x64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-netbsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-netbsd-x64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-openbsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-openbsd-x64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-sunos-x64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-win32-arm64	7.0.2	Apache-2.0	desenvolvimento
+frontend	@typescript/typescript-win32-x64	7.0.2	Apache-2.0	desenvolvimento
+frontend	agent-base	6.0.2	MIT	execução ou opcional
+frontend	aria-hidden	1.2.6	MIT	execução ou opcional
+frontend	asynckit	0.4.0	MIT	execução ou opcional
+frontend	attr-accept	4.0.1	MIT	execução ou opcional
+frontend	axios	1.22.0	MIT	execução ou opcional
+frontend	baseline-browser-mapping	2.11.31	Apache-2.0	execução ou opcional
+frontend	call-bind-apply-helpers	1.0.2	MIT	execução ou opcional
+frontend	caniuse-lite	1.0.30001819	CC-BY-4.0	execução ou opcional
+frontend	canvas-dither	1.0.1	MIT	execução ou opcional
+frontend	canvas-flatten	1.0.1	MIT	execução ou opcional
+frontend	class-variance-authority	0.7.1	Apache-2.0	execução ou opcional
+frontend	client-only	0.0.1	MIT	execução ou opcional
+frontend	clsx	2.1.1	MIT	execução ou opcional
+frontend	combined-stream	1.0.8	MIT	execução ou opcional
+frontend	core-js	3.50.0	MIT	execução ou opcional
+frontend	csstype	3.2.3	MIT	execução ou opcional
+frontend	debug	4.4.3	MIT	execução ou opcional
+frontend	delayed-stream	1.0.0	MIT	execução ou opcional
+frontend	detect-libc	2.1.2	Apache-2.0	execução ou opcional
+frontend	detect-node-es	1.1.0	MIT	execução ou opcional
+frontend	dompurify	3.5.1	(MPL-2.0 OR Apache-2.0)	execução ou opcional
+frontend	dunder-proto	1.0.1	MIT	execução ou opcional
+frontend	enhanced-resolve	5.27.0	MIT	desenvolvimento
+frontend	es-define-property	1.0.1	MIT	execução ou opcional
+frontend	es-errors	1.3.0	MIT	execução ou opcional
+frontend	es-object-atoms	1.1.2	MIT	execução ou opcional
+frontend	es-set-tostringtag	2.1.0	MIT	execução ou opcional
+frontend	fflate	0.4.9	MIT	execução ou opcional
+frontend	file-selector	5.0.3	MIT	execução ou opcional
+frontend	follow-redirects	1.16.2	MIT	execução ou opcional
+frontend	form-data	4.0.6	MIT	execução ou opcional
+frontend	function-bind	1.1.2	MIT	execução ou opcional
+frontend	get-intrinsic	1.3.0	MIT	execução ou opcional
+frontend	get-nonce	1.0.1	MIT	execução ou opcional
+frontend	get-proto	1.0.1	MIT	execução ou opcional
+frontend	goober	2.1.18	MIT	execução ou opcional
+frontend	gopd	1.2.0	MIT	execução ou opcional
+frontend	graceful-fs	4.2.12	BlueOak-1.0.0	desenvolvimento
+frontend	has-symbols	1.1.0	MIT	execução ou opcional
+frontend	has-tostringtag	1.0.2	MIT	execução ou opcional
+frontend	hasown	2.0.4	MIT	execução ou opcional
+frontend	https-proxy-agent	5.0.1	MIT	execução ou opcional
+frontend	icu-minify	4.15.2	MIT	execução ou opcional
+frontend	intl-messageformat	11.2.14	BSD-3-Clause	execução ou opcional
+frontend	jiti	2.7.0	MIT	desenvolvimento
+frontend	lightningcss	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-android-arm64	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-darwin-arm64	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-darwin-x64	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-freebsd-x64	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-linux-arm-gnueabihf	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-linux-arm64-gnu	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-linux-arm64-musl	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-linux-x64-gnu	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-linux-x64-musl	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-win32-arm64-msvc	1.33.0	MPL-2.0	desenvolvimento
+frontend	lightningcss-win32-x64-msvc	1.33.0	MPL-2.0	desenvolvimento
+frontend	lucide-react	1.87.0	ISC	execução ou opcional
+frontend	magic-string	1.4.5	MIT	desenvolvimento
+frontend	math-intrinsics	1.1.0	MIT	execução ou opcional
+frontend	mime-db	1.52.0	MIT	execução ou opcional
+frontend	mime-types	2.1.35	MIT	execução ou opcional
+frontend	ms	2.1.3	MIT	execução ou opcional
+frontend	nanoid	3.3.20	MIT	execução ou opcional
+frontend	next	16.5.0	MIT	execução ou opcional
+frontend	normalize-wheel	1.0.1	BSD-3-Clause	execução ou opcional
+frontend	oxfmt	0.81.0	MIT	desenvolvimento
+frontend	oxlint	1.96.0	MIT	desenvolvimento
+frontend	picocolors	1.1.1	ISC	execução ou opcional
+frontend	playwright	1.65.2	Apache-2.0	execução ou opcional
+frontend	playwright-core	1.65.2	Apache-2.0	execução ou opcional
+frontend	postcss	8.5.34	MIT	execução ou opcional
+frontend	posthog-js	1.457.6	(Apache-2.0 AND MIT)	execução ou opcional
+frontend	preact	10.29.8	MIT	execução ou opcional
+frontend	query-selector-shadow-dom	1.0.1	MIT	execução ou opcional
+frontend	radix-ui	1.8.1	MIT	execução ou opcional
+frontend	react	19.3.1	MIT	execução ou opcional
+frontend	react-dom	19.3.1	MIT	execução ou opcional
+frontend	react-dropzone	20.2.1	MIT	execução ou opcional
+frontend	react-easy-crop	6.2.5	MIT	execução ou opcional
+frontend	react-hot-toast	2.6.1	MIT	execução ou opcional
+frontend	react-remove-scroll	2.7.2	MIT	execução ou opcional
+frontend	react-remove-scroll-bar	2.3.8	MIT	execução ou opcional
+frontend	react-style-singleton	2.2.3	MIT	execução ou opcional
+frontend	resize-image-data	0.3.1	MIT	execução ou opcional
+frontend	scheduler	0.28.0	MIT	execução ou opcional
+frontend	semver	7.8.6	ISC	execução ou opcional
+frontend	sharp	0.35.6	Apache-2.0	execução ou opcional
+frontend	source-map-js	1.2.4	BSD-3-Clause	execução ou opcional
+frontend	styled-jsx	5.1.6	MIT	execução ou opcional
+frontend	tailwind-merge	3.7.3	MIT	execução ou opcional
+frontend	tailwindcss	4.3.5	MIT	desenvolvimento
+frontend	tapable	2.3.3	MIT	desenvolvimento
+frontend	tinypool	2.2.0	MIT	desenvolvimento
+frontend	tslib	2.8.1	0BSD	desenvolvimento
+frontend	tslib	2.8.1	0BSD	execução ou opcional
+frontend	tw-animate-css	1.4.0	MIT	desenvolvimento
+frontend	typescript	7.0.2	Apache-2.0	desenvolvimento
+frontend	undici-types	8.9.0	MIT	desenvolvimento
+frontend	use-callback-ref	1.3.3	MIT	execução ou opcional
+frontend	use-intl	4.15.1	MIT	execução ou opcional
+frontend	use-sidecar	1.1.3	MIT	execução ou opcional
+frontend	vaul	1.1.2	MIT	execução ou opcional
+frontend	web-vitals	6.2.3	Apache-2.0	execução ou opcional
+frontend	web-vitals-soft-navs	6.2.1	Apache-2.0	execução ou opcional
+frontend	zustand	5.1.0	MIT	execução ou opcional
+gateway	@types/node	26.6.11	MIT	desenvolvimento
+gateway	@types/ws	8.18.2	MIT	desenvolvimento
+gateway	@typescript/typescript-aix-ppc64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-darwin-arm64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-darwin-x64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-freebsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-freebsd-x64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-arm	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-arm64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-loong64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-mips64el	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-ppc64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-riscv64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-s390x	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-linux-x64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-netbsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-netbsd-x64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-openbsd-arm64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-openbsd-x64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-sunos-x64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-win32-arm64	7.0.2	Apache-2.0	desenvolvimento
+gateway	@typescript/typescript-win32-x64	7.0.2	Apache-2.0	desenvolvimento
+gateway	typescript	7.0.2	Apache-2.0	desenvolvimento
+gateway	undici-types	8.9.0	MIT	desenvolvimento
+gateway	ws	8.23.1	MIT	execução ou opcional
