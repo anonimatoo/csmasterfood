@@ -302,7 +302,10 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
       { headers },
     );
     const results = (found.results ?? []) as { status: string }[];
-    return results.find((entry) => entry.status === 'approved') ?? results[0] ?? null;
+    const matches = results.filter(
+      (entry) => 'external_reference' in entry && entry.external_reference === reference,
+    );
+    return matches.find((entry) => entry.status === 'approved') ?? matches[0] ?? null;
   };
   return {
     id: 'mercado-pago',
@@ -343,7 +346,8 @@ export function mercadoPagoProvider(cfg: AdapterConfig): PaymentProvider {
       const id = String(event.data?.id ?? '');
       const manifest = `id:${id};request-id:${header(incoming, 'x-request-id')};ts:${parts.ts};`;
       requireSignature(safeEqual(parts.v1 ?? '', hmac('sha256', cfg.webhookSecret, manifest)));
-      requireFresh(Number(parts.ts) / 1000, clock());
+      requireSignature(/^\d{10}(?:\d{3})?$/.test(parts.ts));
+      requireFresh(Number(parts.ts) / (parts.ts.length === 13 ? 1000 : 1), clock());
       const payment = await callJson(cfg, `${base}/v1/payments/${encodeURIComponent(id)}`, {
         headers,
       });

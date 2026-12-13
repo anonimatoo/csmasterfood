@@ -329,7 +329,7 @@ function mercadoPago(): Fixture {
       return { id: 'pref_1', init_point: 'https://mercadopago.test/checkout/v1/redirect?pref_id=pref_1' };
     }
     if (url.pathname === '/v1/payments/search') {
-      return { results: paid ? [{ id: 555, status: 'approved', transaction_amount: 10.25, currency_id: 'USD' }] : [] };
+      return { results: paid ? [{ id: 554, external_reference: 'different', status: 'approved', transaction_amount: 99, currency_id: 'USD' }, { id: 555, external_reference: reference, status: 'approved', transaction_amount: 10.25, currency_id: 'USD' }] : [] };
     }
     if (url.pathname === '/v1/payments/555') return { id: 555, status: 'approved', external_reference: reference };
     if (url.pathname === '/v1/payments/555/refunds') return { id: 9 };
