@@ -16,7 +16,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: npm ci
+      - run: npm ci --ignore-scripts
+      - run: npm run postinstall
+      - run: npm run test:online-payments-lifecycle
       - run: npm ci --prefix frontend
       - run: npm ci --prefix extensions/whatsapp --ignore-scripts
       - run: npm ci --prefix extensions/mercado-pago --ignore-scripts
