@@ -96,7 +96,7 @@ export function AccentThemePicker() {
           onClick={() => select(null)}
           className="min-h-10 px-2 text-sm underline"
         >
-          Reset to Blue
+          Restaurar Fire
         </button>
       </div>
     </div>
