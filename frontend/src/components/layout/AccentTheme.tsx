@@ -1,6 +1,7 @@
 'use client';
 
 import { useId, useSyncExternalStore } from 'react';
+import { usePosSettingsStore } from '@/store/pos-settings';
 import { useAuthStore } from '@/store/auth';
 import { accents, accentTokens, normalizeColor } from '@/lib/theme-palette.mjs';
 
@@ -58,10 +59,11 @@ export function AccentTheme() {
 export function AccentThemePicker() {
   const { color, select } = useAccent();
   const pickerId = useId();
+  const pt = usePosSettingsStore((state) => state.language === 'pt');
   return (
     <div className="mt-6 border-t border-border pt-5">
-      <h3 className="font-medium text-foreground">Accent color</h3>
-      <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Accent color presets">
+      <h3 className="font-medium text-foreground">{pt ? 'Cor de destaque' : 'Accent color'}</h3>
+      <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label={pt ? 'Cores de destaque' : 'Accent color presets'}>
         {accents.map((accent) => (
           <button
             key={accent.color}
@@ -96,7 +98,7 @@ export function AccentThemePicker() {
           onClick={() => select(null)}
           className="min-h-10 px-2 text-sm underline"
         >
-          Restaurar Fire
+          {pt ? 'Restaurar Fire' : 'Reset to Fire'}
         </button>
       </div>
     </div>

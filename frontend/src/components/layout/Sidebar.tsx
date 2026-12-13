@@ -304,13 +304,12 @@ export default function AppSidebar() {
           <SidebarMenuItem>
             <SidebarMenuButton size="lg" asChild>
               <Link href={homeHref}>
-                <div className="flex aspect-square size-8 shrink-0 items-center justify-center rounded-md bg-sidebar-primary text-sidebar-primary-foreground font-semibold">
-                  {(currentTenant?.business_name || tCommon('brandName')).charAt(0).toUpperCase()}
-                </div>
+                <img src="/cs-fire.svg" width={36} height={36} alt="" className="size-9 shrink-0" />
                 <div className="flex flex-col gap-0.5 min-w-0 leading-none">
                   <span className="font-semibold truncate">
-                    {currentTenant?.business_name || tCommon('brandName')}
+                    CS Master Food
                   </span>
+                  <span className="truncate text-xs text-muted-foreground">{currentTenant?.business_name || 'Fire Edition'}</span>
                 </div>
               </Link>
             </SidebarMenuButton>

@@ -1,10 +1,10 @@
 :root {
   --bg: #fafafa;
   --card: #ffffff;
-  --text: #1c1917;
+  --text: #171717;
   --muted: #57534e;
   --line: #e7e5e4;
-  --accent: #b45309;
+  --accent: #D71920;
   --accent-text: #ffffff;
   --danger: #b91c1c;
   --ok: #15803d;
@@ -31,7 +31,7 @@
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: linear-gradient(100deg, #D71920, #FF4500, #FFB800) top / 100% 4px no-repeat, var(--bg);
   color: var(--text);
   font: 16px/1.45 system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   -webkit-text-size-adjust: 100%;

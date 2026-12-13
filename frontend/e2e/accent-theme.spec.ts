@@ -25,12 +25,12 @@ test('appearance applies and reloads a preset and a custom accent', async ({ pag
   await page.reload();
   await expect(page.getByLabel('Custom color')).toHaveValue('#a02762');
   await expect.poll(token).toBe('#A02762');
-  await page.getByRole('button', { name: 'Reset to Blue' }).click();
-  await expect(accent.getByRole('button', { name: 'Blue' })).toHaveAttribute(
+  await page.getByRole('button', { name: 'Reset to Fire' }).click();
+  await expect(accent.getByRole('button', { name: 'Fire' })).toHaveAttribute(
     'aria-pressed',
     'true',
   );
-  await expect.poll(token).toBe('');
+  await expect.poll(token).toBe('#D71920');
 });
 
 test('staff can choose an accent from the account menu', async ({ page }) => {
