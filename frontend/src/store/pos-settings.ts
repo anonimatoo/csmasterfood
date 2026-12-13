@@ -74,7 +74,7 @@ export interface PosSettingsState {
   tablesRequired: boolean;
   posHomeView: PosHomeView;
   posFloorLayout: PosFloorLayout;
-  // UI language synced from tenant on auth load with browser default fallback.
+  // UI language synced from tenant on auth load with Portuguese fallback.
   language: Language;
   // Printer settings
   printerPaperSize: PaperSize;
@@ -226,7 +226,7 @@ export const usePosSettingsStore = create<PosSettingsState>()(
       tablesRequired: true,
       posHomeView: 'menu',
       posFloorLayout: 'grid',
-      language: 'en',
+      language: 'pt',
       // Printer defaults
       printerPaperSize: 'thermal58',
       printerEnabled: false,

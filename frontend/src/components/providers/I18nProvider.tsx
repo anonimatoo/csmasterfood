@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { IntlProvider } from 'use-intl';
 import { usePosSettingsStore } from '@/store/pos-settings';
-import { LANGUAGES, getBrowserLanguage, isLanguage, type Language } from '@/lib/i18n';
+import { LANGUAGES, isLanguage, type Language } from '@/lib/i18n';
 import { getCachedMessages, loadLocaleMessages } from '@/lib/i18n/loader';
 
 /** Wraps application in use-intl's IntlProvider with lazy-loaded messages,
@@ -20,12 +20,10 @@ function resolveInitialLanguage(): Language {
         }
       }
     } catch {
-      // Fall through to browser detection
+      // Keep the default language
     }
   }
-  const browser = getBrowserLanguage();
-  if (LANGUAGES[browser]) return browser;
-  return 'en';
+  return 'pt';
 }
 
 /** Error handler for IntlProvider suppressing ENVIRONMENT_FALLBACK warnings. */
@@ -46,7 +44,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   const [active, setActive] = useState<Language>('en');
   const activeRef = useRef<Language>('en');
 
-  // Resolve deterministic initial language (persisted > browser > en)
+  // Resolve deterministic initial language (persisted > pt)
   // and synchronize with posSettingsStore.
   useEffect(() => {
     const initial = resolveInitialLanguage();
