@@ -524,7 +524,9 @@
       "!**/*.{js,cjs,mjs,d.ts,d.cts,d.mts}.map",
       "!**/better-sqlite3/build/Release/test_extension.node",
       "LICENSE",
-      "THIRD-PARTY-NOTICES.md"
+      "THIRD-PARTY-NOTICES.md",
+      "docs/cs-master-food/*-LICENSE.txt",
+      "docs/LICENSING.md"
     ],
     "publish": {
       "provider": "github",
@@ -669,7 +671,13 @@
           "Keywords": "pos;point of sale;restaurant;cafe;billing;invoice;",
           "StartupWMClass": "cs-master-food"
         }
-      }
+      },
+      "extraFiles": [
+        {
+          "from": "assets/br.com.cssolucoesdigitais.csmasterfood.metainfo.xml",
+          "to": "usr/share/metainfo/br.com.cssolucoesdigitais.csmasterfood.metainfo.xml"
+        }
+      ]
     },
     "appImage": {
       "artifactName": "cs-master-food-${version}-${arch}.AppImage"

@@ -22,9 +22,17 @@ jobs:
       - run: npm run build:frontend
       - run: npm run test:online-payments-lifecycle
       - run: npx --no-install electron-builder --linux AppImage --x64 --publish never
+      - name: Conferir AppImage e registrar SHA-256
+        run: |
+          cd release
+          file *.AppImage | grep 'ELF 64-bit'
+          sha256sum *.AppImage | tee SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
           name: CS-Master-Food-Linux-validation
-          path: release/*.AppImage
+          path: |
+            release/SHA256SUMS.txt
+            release/*.AppImage
           retention-days: 7
           if-no-files-found: error

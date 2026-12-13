@@ -30,9 +30,21 @@ jobs:
       - run: npm run test:secure-network-windows
       - run: npm test --prefix extensions/whatsapp
       - run: npx --no-install electron-builder --win nsis --x64 --publish never
+      - name: Conferir instalador e registrar SHA-256
+        shell: pwsh
+        run: |
+          $exe = Get-Item release/CS-Master-Food-Setup.exe
+          $stream = $exe.OpenRead()
+          try {
+            if ($stream.ReadByte() -ne 77 -or $stream.ReadByte() -ne 90) { throw "Cabeçalho inválido" }
+          } finally { $stream.Dispose() }
+          $hash = (Get-FileHash $exe.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  $($exe.Name)" | Tee-Object -FilePath release/SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
           name: CS-Master-Food-Windows-validation
-          path: release/CS-Master-Food-Setup.exe
+          path: |
+            release/SHA256SUMS.txt
+            release/CS-Master-Food-Setup.exe
           retention-days: 7
           if-no-files-found: error

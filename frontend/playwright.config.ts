@@ -15,6 +15,13 @@ export default defineConfig({
   reporter: process.env.CI ? [['line'], ['html', { open: 'never' }]] : 'list',
   use: {
     headless: true,
+    // Legacy journeys assert English labels. Exercise the saved-language path explicitly.
+    storageState: {
+      cookies: [],
+      origins: [{ origin: new URL(E2E_BASE_URL).origin, localStorage: [
+        { name: 'pos-settings', value: JSON.stringify({ state: { language: 'en' }, version: 6 }) },
+      ] }],
+    },
     actionTimeout: 20_000,
     trace: 'on-first-retry', // Upload traces for debugging CI flakes
   },

@@ -255,12 +255,20 @@ function run() {
     'npm run build:frontend && npm run build && electron-builder --win appx --x64 --arm64 --config.npmRebuild=false',
     'build:appx must preserve local x64 and arm64 Store builds',
   );
-  assert.ok(build?.appx?.identityName, 'build.appx.identityName must be set');
-  assert.ok(build?.appx?.publisher, 'build.appx.publisher must be set');
-  assert.ok(winTargets.includes('appx'), 'win build target must include appx');
-  const appxConfig = (build?.win?.target || []).find((target: any) => target.target === 'appx');
-  assert.ok(appxConfig?.arch?.includes('arm64'), 'win appx target must include arm64');
-
+  if (pkg.name === 'cs-master-food') {
+    assert.equal(build.appx, undefined, 'never distribute under another Store publisher');
+    assert.deepEqual(winTargets, ['nsis']);
+    assert.deepEqual(build.win.target[0].arch, ['x64']);
+    assert.equal(build.appId, 'br.com.cssolucoesdigitais.csmasterfood');
+    assert.equal(build.publish.owner, 'anonimatoo');
+    assert.equal(build.publish.repo, 'csmasterfood');
+  } else {
+    assert.ok(build?.appx?.identityName, 'build.appx.identityName must be set');
+    assert.ok(build?.appx?.publisher, 'build.appx.publisher must be set');
+    assert.ok(winTargets.includes('appx'), 'win build target must include appx');
+    const appxConfig = (build?.win?.target || []).find((target: any) => target.target === 'appx');
+    assert.ok(appxConfig?.arch?.includes('arm64'), 'win appx target must include arm64');
+  }
   assert.equal(build?.snapcraft?.base, 'core24', 'snapcraft must use core24');
   const snapPlugs = build?.snapcraft?.core24?.plugs || [];
   assert.ok(snapPlugs.includes('default'), 'snapcraft must preserve the default Electron plugs');
@@ -279,13 +287,13 @@ function run() {
 
   assert.equal(
     build?.linux?.artifactName,
-    'flocafe-${version}-linux.${ext}',
+    'cs-master-food-${version}-${arch}.${ext}',
     'Linux package artifact template must remain deterministic',
   );
   assert.equal(
     build?.appImage?.artifactName,
-    'flocafe-${version}-linux.appimage',
-    'AppImage artifact extension must be lowercase',
+    'cs-master-food-${version}-${arch}.AppImage',
+    'AppImage must identify product, version and architecture',
   );
   assert.equal(
     builderUtil.getArtifactArchName(builderUtil.Arch.x64, 'AppImage'),
@@ -301,7 +309,7 @@ function run() {
     assert.ok(
       typeof artifact === 'string' &&
         artifact.includes('${version}') &&
-        !artifact.includes('${arch}') &&
+        artifact.includes('${arch}') &&
         !/\s/.test(artifact.replace(/\$\{[^}]+\}/g, '')),
       `Linux artifact template must be safe: ${JSON.stringify(artifact)}`,
     );
@@ -1204,8 +1212,7 @@ exit 1
   const winArtifact = build?.win?.artifactName;
   assert.ok(
     typeof winArtifact === 'string' &&
-      winArtifact.includes('${arch}') &&
-      winArtifact.includes('win') &&
+      winArtifact === 'CS-Master-Food-Setup.${ext}' &&
       !/\s/.test(winArtifact.replace(/\$\{[^}]+\}/g, '')),
     `win artifact template must be safe: ${JSON.stringify(winArtifact)}`,
   );

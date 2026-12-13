@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.cssolucoesdigitais.csmasterfood</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>CS Master Food</name>
+  <summary>Gestão de restaurantes com caixa, salão e cozinha</summary>
+  <developer id="br.com.cssolucoesdigitais">
+    <name>CS Soluções Digitais</name>
+  </developer>
+  <description><p>O CS Master Food reúne vendas locais, pedidos e operação da cozinha. Baseado no FloCafe.</p></description>
+  <launchable type="desktop-id">cs-master-food.desktop</launchable>
+  <url type="homepage">https://github.com/anonimatoo/csmasterfood</url>
+</component>
