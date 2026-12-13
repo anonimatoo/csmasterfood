@@ -1,0 +1,30 @@
+name: CS Master Food Linux
+on:
+  push:
+    branches: [feature/release]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run postinstall
+      - run: npm ci --prefix frontend --ignore-scripts
+      - run: npm run build
+      - run: npm run build:frontend
+      - run: npm run test:online-payments-lifecycle
+      - run: npx --no-install electron-builder --linux AppImage --x64 --publish never
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CS-Master-Food-Linux-validation
+          path: release/*.AppImage
+          retention-days: 7
+          if-no-files-found: error
