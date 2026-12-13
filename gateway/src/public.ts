@@ -509,6 +509,7 @@ export class PublicSite {
       );
     send(response, 200, {
       status: status?.status ?? 'received',
+      ...(status?.payment_confirmed === true ? { payment_confirmed: true } : {}),
       reason: status?.reason ?? null,
       display_number: status?.display_number ?? null,
       order_number: status?.order_number ?? null,

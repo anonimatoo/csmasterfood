@@ -1,0 +1,61 @@
+name: CS Master Food browser regression
+on:
+  push:
+    branches: [feature/release]
+    paths: ['.github/workflows/cs-regression.yml', 'frontend/**', 'main/**', 'shared/**']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm ci --prefix frontend --ignore-scripts
+      - run: npm run build
+      - run: npm run build:frontend
+      - run: tar czf runtime.tar.gz dist frontend/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: test-runtime
+          path: runtime.tar.gz
+          retention-days: 1
+  regression:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, desktop, demo]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          name: test-runtime
+      - run: tar xzf runtime.tar.gz
+      - run: npm ci --ignore-scripts
+      - run: npm run postinstall
+      - run: npm ci --prefix frontend --ignore-scripts
+      - run: cd frontend && npx --no-install playwright install chromium
+      - name: Test
+        working-directory: frontend
+        env:
+          SUITE: ${{ matrix.suite }}
+        run: |
+          case "$SUITE" in
+            desktop) xvfb-run -a npx --no-install playwright test --config=playwright.electron.config.ts --project=electron-desktop --reporter=line ;;
+            demo) npx --no-install playwright test --config=playwright.demo.config.ts --project=chromium --reporter=line ;;
+            *) npx --no-install playwright test --config=playwright.config.ts --shard="$SUITE/12" --reporter=line ;;
+          esac

@@ -251,6 +251,7 @@ export const TRACKING_STATUSES = [
 export type TrackingStatus = (typeof TRACKING_STATUSES)[number];
 
 export type OrderStatusUpdate = {
+  payment_confirmed?: boolean;
   gateway_order_id: string;
   status: TrackingStatus;
   /** One of the reject reasons, never free text. */

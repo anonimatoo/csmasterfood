@@ -693,7 +693,7 @@ export class GatewayConnector {
         getDatabase()
           .prepare(
             `SELECT c.id, c.gateway_order_id, c.display_number, c.status, c.reason,
-                    c.gateway_synced_status, o.status AS order_status, o.order_number
+                    c.payment_state, c.gateway_synced_status, o.status AS order_status, o.order_number
              FROM channel_orders c LEFT JOIN orders o ON o.id = c.order_id
              WHERE c.via_gateway = 1 AND c.received_at >= datetime('now', ?)`,
           )
@@ -703,6 +703,7 @@ export class GatewayConnector {
           display_number: string;
           status: string;
           reason: string | null;
+          payment_state: string;
           gateway_synced_status: string | null;
           order_status: string | null;
           order_number: string | null;
@@ -710,10 +711,11 @@ export class GatewayConnector {
     );
     for (const row of rows) {
       const tracking = trackingStatus(row);
-      const key = `${tracking}|${row.reason ?? ''}`;
+      const key = `${tracking}|${row.reason ?? ''}|${row.payment_state}`;
       if (key === row.gateway_synced_status) continue;
       const reply = await this.ask('order.status', {
         gateway_order_id: row.gateway_order_id,
+        payment_confirmed: row.payment_state === "paid",
         status: tracking,
         reason: row.reason,
         display_number: row.display_number,
