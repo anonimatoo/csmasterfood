@@ -118,6 +118,12 @@ test.describe('Customer display pairing and clipboard safety', () => {
     createdOrderIds.push(readyOrder.id);
 
     const displayContext = await browser.newContext();
+    // The pairing link may use the LAN address instead of the staff browser's origin.
+    await displayContext.addInitScript(() => {
+      if (!localStorage.getItem('pos-settings')) {
+        localStorage.setItem('pos-settings', JSON.stringify({ state: { language: 'en' }, version: 6 }));
+      }
+    });
     try {
       const displayPage = await displayContext.newPage();
 

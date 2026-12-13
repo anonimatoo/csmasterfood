@@ -1,3 +1,4 @@
+import { getE2eToken } from './helpers/test-auth';
 import { test, expect, type Locator } from '@playwright/test';
 import { E2E_BASE_URL, E2E_KDS_BASE_URL } from './helpers/urls';
 
@@ -69,12 +70,11 @@ test('KDS kanban requires confirmation when skipping preparation stages', async 
       ],
     },
   });
-  await page.request.delete(`${E2E_BASE_URL}/api/products/${kanbanProduct.id}`, {
-    headers: authHeaders,
-  });
-  await page.request.delete(`${E2E_BASE_URL}/api/addon-groups/${addonGroup.id}`, {
-    headers: authHeaders,
-  });
+  const cleanup = { headers: { Authorization: `Bearer ${getE2eToken()}` } };
+  const removed = await page.request.delete(`${E2E_BASE_URL}/api/products/${kanbanProduct.id}`, cleanup);
+  expect(removed.ok(), await removed.text()).toBeTruthy();
+  const detached = await page.request.delete(`${E2E_BASE_URL}/api/addon-groups/${addonGroup.id}`, cleanup);
+  expect(detached.ok(), await detached.text()).toBeTruthy();
   expect(orderRes.ok()).toBeTruthy();
   const { order } = await orderRes.json();
   const orderNumStr = `#${order.order_number}`;

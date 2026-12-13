@@ -333,8 +333,8 @@ async function run() {
     });
     assert.equal(
       themeBrandColor,
-      'var(--flo-accent-solid, #3248FF)',
-      'the brand color follows the selected accent with the default blue fallback',
+      'var(--flo-accent-solid, #D71920)',
+      'the brand color follows the selected accent with the default Fire fallback',
     );
     assert.equal(
       themeBrandLight,
@@ -343,7 +343,7 @@ async function run() {
     );
     assert.equal(
       rootBrandSurface,
-      'var(--flo-accent-tint, #e8ebff)',
+      'var(--flo-accent-tint, #FFF4EC)',
       'light mode keeps its default tint',
     );
     assert.equal(

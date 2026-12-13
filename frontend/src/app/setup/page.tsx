@@ -1,4 +1,5 @@
 'use client';
+import { FireIdentity } from '@/components/layout/FireIdentity';
 
 import { useState, useEffect, useCallback, useRef } from 'react';
 import axios from 'axios';
@@ -420,13 +421,10 @@ export default function SetupPage() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-background to-muted px-4 py-12">
       <div className="w-full max-w-2xl">
-        <div className="text-center mb-8">
-          <img src="/cs-fire.svg" alt="" width={72} height={72} className="mx-auto mb-4" />
-          <div className="text-3xl font-bold tracking-tight">CS Master Food</div>
-          <div className="text-sm text-muted-foreground">Gestão inteligente. Operação completa.</div>
-          <h1 className="text-3xl font-bold">{t('welcome')}</h1>
-          <p className="text-muted-foreground mt-2">{t('tagline')}</p>
-        </div>
+        <header className="text-center mb-8">
+          <FireIdentity size={72} />
+          <h1 className="text-xl mt-4 font-semibold">{t('welcome')}</h1>
+        </header>
 
         <div className="flex justify-center gap-2 mb-6">
           {[1, 2, 3, 4, 5, 6].map((s) => (

@@ -114,6 +114,43 @@ async function main() {
   } catch (error) {
     assertEqualOrThrow((error as Error).message, 'provider_http_402', 'error carries status only');
   }
+  const basePayment = {
+    id: 42, external_reference: 'cs-test', live_mode: false, collector_id: 17,
+    status: 'approved', transaction_amount: 12.34, currency_id: 'BRL',
+  };
+  let response: unknown = { results: [basePayment] };
+  const sandbox = PROVIDER_ADAPTERS['mercado-pago']({
+    secretKey: 'TEST-fixture', webhookSecret: 'fixture', merchantAccount: '17',
+    now: () => NOW, fetch: async () => Response.json(response),
+  });
+  const approved = await sandbox.fetchStatus('cs-test');
+  assertEqualOrThrow(approved.amountMinor, '1234', 'MP BRL cents');
+  assertEqualOrThrow(approved.state, 'succeeded', 'MP approved for expected store');
+  for (const mismatch of [{ live_mode: true }, { collector_id: 18 }, { currency_id: 'USD' }]) {
+    response = { results: [{ ...basePayment, ...mismatch }] };
+    assertOrThrow(await rejects(() => sandbox.fetchStatus('cs-test')), 'MP rejects cross-account or live settlement');
+  }
+  response = { results: [basePayment, { ...basePayment, id: 43 }] };
+  assertOrThrow(await rejects(() => sandbox.fetchStatus('cs-test')), 'MP duplicate approval requires review');
+  response = { results: [{ ...basePayment, external_reference: 'not-this-order' }] };
+  assertEqualOrThrow((await sandbox.fetchStatus('cs-test')).state, 'pending', 'MP ignores other orders');
+  for (const [status, expected] of Object.entries({
+    rejected: 'failed', cancelled: 'failed', in_process: 'pending', refunded: 'refunded', expired: 'expired',
+  })) {
+    response = { results: [{ ...basePayment, status }] };
+    assertEqualOrThrow((await sandbox.fetchStatus('cs-test')).state, expected, 'MP ' + status);
+  }
+  const seconds = Math.floor(NOW / 1000);
+  const digest = createHmac('sha256', 'fixture')
+    .update(`id:42;request-id:req;ts:${seconds};`).digest('hex');
+  const notify = () => sandbox.verifyWebhook(
+    Buffer.from(JSON.stringify({type:'payment',data:{id:'42'}})),
+    { 'x-request-id':'req', 'x-signature':`ts=${seconds},v1=${digest}` },
+  );
+  response = basePayment;
+  assertEqualOrThrow((await notify()).reference, 'cs-test', 'MP signed webhook uses provider reference');
+  response = { ...basePayment, id:43 };
+  assertOrThrow(await rejects(notify), 'MP refuses mismatched transaction ID');
   console.log('online payment adapters: ok');
 }
 

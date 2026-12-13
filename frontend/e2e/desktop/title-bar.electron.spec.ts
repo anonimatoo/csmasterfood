@@ -65,7 +65,7 @@ test('real preload, renderer, and main boundaries reach an authenticated dashboa
     expect(runtime.focusedAttribute).toBe('true');
   }
   expect(runtime.desktopAttribute).toBe('true');
-  expect(runtime.appInfo).toMatchObject({ name: 'flo-desktop', platform: process.platform });
+  expect(runtime.appInfo).toMatchObject({ name: 'cs-master-food', platform: process.platform });
   expect(runtime.updateStatus.status).toBeTruthy();
   expect(runtime.updateStatus.info.version).toBeTruthy();
   expect(runtime.readiness).toEqual({ success: true });

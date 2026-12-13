@@ -40,7 +40,7 @@
     "showcase:record": "node scripts/demo/record-showcase.cjs",
     "showcase:verify": "node scripts/demo/verify-showcase.cjs",
     "build:all-platforms": "npm run build:frontend && npm run build && electron-builder --win --mac --linux",
-    "postinstall": "install-electron && npm run verify:electron && node scripts/prepare-snap-build.cjs",
+    "postinstall": "install-electron && node scripts/verify-cs-sqlite.cjs && npm run verify:electron && node scripts/prepare-snap-build.cjs",
     "prepare": "node .husky/install.mjs",
     "verify:electron": "node scripts/verify-electron-runtime.cjs",
     "verify:release-artifacts": "node scripts/assert-release-artifact-names.cjs",

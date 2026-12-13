@@ -755,6 +755,7 @@ assertEqualOrThrow(
   'node .husky/install.mjs',
   'contributor installs must go through the hook installation gate',
 );
+assertEqualOrThrow(rootScripts.build.npmRebuild, false, 'the packaged SQLite binary must match the tested prebuild');
 const postinstallCommands = rootScripts.scripts.postinstall
   .split(/\s*&&\s*/)
   .map((command: string) => command.trim());
@@ -762,7 +763,7 @@ assertEqualOrThrow(
   JSON.stringify(postinstallCommands),
   JSON.stringify([
     'install-electron',
-    'electron-builder install-app-deps',
+    'node scripts/verify-cs-sqlite.cjs',
     'npm run verify:electron',
     'node scripts/prepare-snap-build.cjs',
   ]),

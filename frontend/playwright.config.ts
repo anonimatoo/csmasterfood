@@ -18,9 +18,9 @@ export default defineConfig({
     // Legacy journeys assert English labels. Exercise the saved-language path explicitly.
     storageState: {
       cookies: [],
-      origins: [{ origin: new URL(E2E_BASE_URL).origin, localStorage: [
+      origins: [E2E_BASE_URL, E2E_KDS_BASE_URL, E2E_SERVER_APP_BASE_URL].map(base => ({ origin: new URL(base).origin, localStorage: [
         { name: 'pos-settings', value: JSON.stringify({ state: { language: 'en' }, version: 6 }) },
-      ] }],
+      ] })),
     },
     actionTimeout: 20_000,
     trace: 'on-first-retry', // Upload traces for debugging CI flakes

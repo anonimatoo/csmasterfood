@@ -10,10 +10,10 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 24
       - run: npm ci --ignore-scripts
@@ -40,7 +40,21 @@ jobs:
           } finally { $stream.Dispose() }
           $hash = (Get-FileHash $exe.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
           "$hash  $($exe.Name)" | Tee-Object -FilePath release/SHA256SUMS.txt
-      - uses: actions/upload-artifact@v4
+      - name: Instalar e remover no perfil temporário do runner Windows
+        shell: pwsh
+        run: |
+          $root = Join-Path $env:RUNNER_TEMP 'CSMasterFoodValidation'
+          $installer = Get-Item release/CS-Master-Food-Setup.exe
+          $install = Start-Process $installer.FullName -ArgumentList "/S /D=$root" -PassThru -Wait
+          if ($install.ExitCode -ne 0) { throw 'Falha na instalação' }
+          $exe = Join-Path $root 'CS Master Food.exe'
+          $archive = Join-Path $root 'resources/app.asar'
+          if (!(Test-Path $exe) -or !(Test-Path $archive)) { throw 'Instalação incompleta' }
+          $uninstaller = Get-ChildItem $root -Filter 'Uninstall*.exe' | Select-Object -First 1
+          if (!$uninstaller) { throw 'Desinstalador ausente' }
+          $remove = Start-Process $uninstaller.FullName -ArgumentList "/S _?=$root" -PassThru -Wait
+          if ($remove.ExitCode -ne 0 -or (Test-Path $exe)) { throw 'Falha na desinstalação' }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: CS-Master-Food-Windows-validation
           path: |
